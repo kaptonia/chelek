@@ -20,7 +20,7 @@ This repository is the home of the protocol's specifications, its standard contr
 
 The client is in development and has no release yet. The standard contracts are deployed on no chain yet.
 
-This repository holds only `base/` for now: Chelek's own specifications, reference implementations, conformance corpora and standard contracts.
+This repository holds two things for now. [`chelek.md`](chelek.md) says why the protocol is built the way it is. `base/` holds Chelek's own specifications, reference implementations, conformance corpora and standard contracts. `chelek.md` is background reading; behaviour is decided by the specifications and contracts in `base/`.
 
 ## What is in `base/`
 
@@ -34,7 +34,7 @@ This repository holds only `base/` for now: Chelek's own specifications, referen
 | `base/chelek/standard/` | The Solidity sources of the standard contracts and their Foundry tests (1,379): the company, the company wallet, the ledger, the book, the clock and the copies registry. The contracts' identity values are in `CODEHASH.md` |
 | `base/chelek/standard/lib/forge-std/` | The Foundry test library (third party, under its own licence) |
 
-Start from [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) and [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md).
+To understand the protocol, read [`chelek.md`](chelek.md). To implement it, start from [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) and [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md).
 
 ## The family
 

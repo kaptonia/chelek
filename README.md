@@ -20,7 +20,7 @@ Chelek 是一套链上的合作与产权协议：几个人怎样共同出资、�
 
 客户端还在开发，没有发布过版本；标准合约还没有部署到任何一条链上。
 
-这个仓库现在只有 `base/`：Chelek 自己的规范文本、参考实现、一致性语料与标准合约。
+这个仓库现在有两样：[`chelek.md`](chelek.md)（英文）讲这套协议为什么这样设计；`base/` 是 Chelek 自己的规范文本、参考实现、一致性语料与标准合约。`chelek.md` 是说明性的读物，行为以 `base/` 里的规范与合约为准。
 
 ## `base/` 里有什么
 
@@ -34,7 +34,7 @@ Chelek 是一套链上的合作与产权协议：几个人怎样共同出资、�
 | `base/chelek/standard/` | 标准合约的 Solidity 源码与 Foundry 测试（1,379 项）：公司、公司钱包、分红账本、交易簿、时间计算、多链登记六份。合约身份值见 `CODEHASH.md` |
 | `base/chelek/standard/lib/forge-std/` | Foundry 测试库（第三方，保留其原有许可） |
 
-从 [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) 与 [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md) 读起。
+想先了解协议，读 [`chelek.md`](chelek.md)；要照着实现，从 [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) 与 [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md) 读起。
 
 ## 同一家族
 
