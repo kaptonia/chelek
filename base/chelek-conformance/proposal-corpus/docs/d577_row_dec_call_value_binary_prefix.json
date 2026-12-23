@@ -1,0 +1,1 @@
+{"calls":[{"data":"0x00","to":"0x4efbc8d60b21fbac78255d6807923986bb968a43","value":"0b1"}],"chain":1,"documents":[{"kind":"abi","name":"wallet.abi.json","sha256":"0xcc584af535634c09e5ef78a7fa4495f0feff27614a89dfb2b38b5678cb03be7f"}],"note_md":"Pay the invoice for March.\n","tags":["procurement","acme"],"v":"chelek.proposal/1"}

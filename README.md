@@ -1,0 +1,31 @@
+# Chelek
+
+中文 | [English](README.en.md)
+
+Chelek 是链上公司的桌面客户端。一家公司就是一份没有主人的合约：席位记着每位股东占几份；收入入账时按当时的席位分给股东，公司可以留成一部分；公司钱包里的资本由股东注入，任何一位股东随时都能把它扫回，按当时的席位分给全体股东。公司没有私钥，以公司名义做的每一件事都写成提案，由股东表决：普通提案在否决期内无人否决即通过，改动公司结构的提案另要过半席位赞成。席位可以转让，也可以经公司自己的交易簿买卖。一家公司可以同时设在几条链上，每条链上各有完整的一份。
+
+客户端替股东与经理人起草提案、逐项核对、读链、把合约此刻的状态说清楚，并发出本人的交易。它没有服务器，也不保管任何人的钱。
+
+## 现在的状态
+
+客户端还在开发，没有发布过版本；标准合约还没有部署到任何一条链上。
+
+这个仓库现在只有 `base/`：Chelek 自己的规范文本、参考实现、一致性语料与标准合约。
+
+## `base/` 里有什么
+
+| 路径 | 内容 |
+|---|---|
+| `base/docs/chelek-charter-v1.md` | 章程规范 `chelek.charter/1`：一家公司创立时定下的名册、席位与值守时间表，公司地址由章程推出 |
+| `base/docs/chelek-proposal-v1.md` | 提案规范 `chelek.proposal/1`：提案文件的形、它的文件哈希与链上摘要，以及哪些提案要过半席位赞成 |
+| `base/docs/chelek-standard-v1.md` | 标准文档：公司合约在链上的行为，从创立、提案、名册到公司钱包、分红账本与继任 |
+| `base/docs/chelek-book-v1.md` | 交易簿文档：席位怎样换成钱，买方挂单、卖出、认购、签收与增发 |
+| `base/chelek-conformance/` | 章程与提案两部规范各自的参考实现（Python）、量具约定与一致性语料（章程 537 例、提案 740 例），以及比对工具。任何实现都以与它逐字节同答为准 |
+| `base/chelek/standard/` | 标准合约的 Solidity 源码与 Foundry 测试（1,379 项）：公司、公司钱包、分红账本、交易簿、时间计算、多链登记六份。合约身份值见 `CODEHASH.md` |
+| `base/chelek/standard/lib/forge-std/` | Foundry 测试库（第三方，保留其原有许可） |
+
+从 [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) 与 [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md) 读起。
+
+## 同一家族
+
+Chelek 与 [Eravon](https://github.com/kaptonia/eravon)、[Miknah](https://github.com/kaptonia/miknah)、[Galeed](https://github.com/kaptonia/galeed)、[Zikaron](https://github.com/kaptonia/zikaron) 出自同一家族。公司可以作 Eravon 订单与 Miknah 合同的一方，可以作 Galeed 的判官行会；换钥与合约升级经 Galeed 的继任簿；读链的一层取自 Zikaron。这几家的规范各在自己的仓库里。

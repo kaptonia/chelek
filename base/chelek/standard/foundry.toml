@@ -1,0 +1,33 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+# The standard's identity is the table of CODEHASH.md: every setting below is
+# part of it, and a different setting is a different standard.
+solc = "0.8.28"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+bytecode_hash = "none"
+cbor_metadata = false
+fs_permissions = [{ access = "read", path = "./" }]
+
+[fuzz]
+runs = 256
+
+[invariant]
+runs = 64
+depth = 32
+fail_on_revert = false
+
+# The deep profile: the same compile, more fuzz and longer invariant plays.
+# Run with FOUNDRY_PROFILE=deep; nothing here touches the identity.
+[profile.deep.fuzz]
+runs = 4096
+
+[profile.deep.invariant]
+runs = 256
+depth = 300
+fail_on_revert = false

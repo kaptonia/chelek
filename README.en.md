@@ -1,0 +1,31 @@
+# Chelek
+
+[中文](README.md) | English
+
+Chelek is a desktop client for companies that live on chain. A company is a contract with no owner. Its seats record each shareholder's share. Revenue is split among the shareholders by the seats of the moment it is booked, and the company may retain a part of it. The capital in the company wallet is paid in by the shareholders, and any one of them can sweep it back at any time, split among all shareholders by the seats of that moment. A company has no private key: everything done in its name is written as a proposal and put to the shareholders. An ordinary proposal passes when its veto period ends with no veto; a proposal that changes the company's structure also needs seats holding more than half to agree. Seats can be transferred, and bought and sold through the company's own book. A company can stand on several chains at once, with a complete copy on each.
+
+The client drafts proposals for shareholders and managers, checks every item, reads the chain, says plainly where each contract stands now, and sends the user's own transactions. It has no server and holds no one's money.
+
+## Status
+
+The client is in development and has no release yet. The standard contracts are deployed on no chain yet.
+
+This repository holds only `base/` for now: Chelek's own specifications, reference implementations, conformance corpora and standard contracts.
+
+## What is in `base/`
+
+| Path | Content |
+|---|---|
+| `base/docs/chelek-charter-v1.md` | The charter specification `chelek.charter/1`: the roster, the seats and the attention schedule a company is founded with; the company's address follows from its charter |
+| `base/docs/chelek-proposal-v1.md` | The proposal specification `chelek.proposal/1`: the form of a proposal file, its file hash and its on-chain digest, and which proposals need more than half of the seats |
+| `base/docs/chelek-standard-v1.md` | The standard document: how the company contract behaves on chain, from founding, proposals and the registry to the wallet, the ledger and succession |
+| `base/docs/chelek-book-v1.md` | The book document: how seats are traded for money, through bids, sales, subscriptions, receipts and minting |
+| `base/chelek-conformance/` | The reference implementation (Python) of each of the two specifications, the harness contracts, the conformance corpora (537 charter cases, 740 proposal cases) and the comparison tools. An implementation conforms when it answers byte for byte as these do |
+| `base/chelek/standard/` | The Solidity sources of the standard contracts and their Foundry tests (1,379): the company, the company wallet, the ledger, the book, the clock and the copies registry. The contracts' identity values are in `CODEHASH.md` |
+| `base/chelek/standard/lib/forge-std/` | The Foundry test library (third party, under its own licence) |
+
+Start from [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) and [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md).
+
+## The family
+
+Chelek belongs to one family with [Eravon](https://github.com/kaptonia/eravon), [Miknah](https://github.com/kaptonia/miknah), [Galeed](https://github.com/kaptonia/galeed) and [Zikaron](https://github.com/kaptonia/zikaron). A company can be a party to an Eravon order or a Miknah contract, and can act as a guild of judges on Galeed. Key rotation and contract upgrades go through Galeed's succession book. The chain-reading layer comes from Zikaron. Each of them keeps its specifications in its own repository.
