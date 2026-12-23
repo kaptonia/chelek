@@ -29,3 +29,7 @@ Chelek 是链上公司的桌面客户端。一家公司就是一份没有主人�
 ## 同一家族
 
 Chelek 与 [Eravon](https://github.com/kaptonia/eravon)、[Miknah](https://github.com/kaptonia/miknah)、[Galeed](https://github.com/kaptonia/galeed)、[Zikaron](https://github.com/kaptonia/zikaron) 出自同一家族。公司可以作 Eravon 订单与 Miknah 合同的一方，可以作 Galeed 的判官行会；换钥与合约升级经 Galeed 的继任簿；读链的一层取自 Zikaron。这几家的规范各在自己的仓库里。
+
+## 许可
+
+`base/` 下的规范文本、标准合约、一致性语料与参考实现，凡版权属 Kaptonia 的，由版权人 Kaptonia 以 CC0 1.0 放弃全部著作权及相关权利，归入公有领域，见 [`LICENSE-CC0`](LICENSE-CC0)；各档内若另有许可标注，此项放弃仍然适用。其中的第三方材料不在此列，保留其原有许可：`base/chelek/standard/lib/forge-std`（Foundry 测试库）。`base/` 之外的代码与文档以 MIT 许可，见 [`LICENSE`](LICENSE)。

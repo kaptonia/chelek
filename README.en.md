@@ -29,3 +29,7 @@ Start from [`base/chelek-conformance/README.md`](base/chelek-conformance/README.
 ## The family
 
 Chelek belongs to one family with [Eravon](https://github.com/kaptonia/eravon), [Miknah](https://github.com/kaptonia/miknah), [Galeed](https://github.com/kaptonia/galeed) and [Zikaron](https://github.com/kaptonia/zikaron). A company can be a party to an Eravon order or a Miknah contract, and can act as a guild of judges on Galeed. Key rotation and contract upgrades go through Galeed's succession book. The chain-reading layer comes from Zikaron. Each of them keeps its specifications in its own repository.
+
+## License
+
+The specification texts, standard contracts, conformance corpora and reference implementations under `base/`, wherever the copyright in them belongs to Kaptonia, are dedicated to the public domain: the copyright holder, Kaptonia, waives all copyright and related rights in them under CC0 1.0, see [`LICENSE-CC0`](LICENSE-CC0). The waiver applies whatever licence line a file there carries. Third-party material there is not covered and keeps its own licence: `base/chelek/standard/lib/forge-std` (the Foundry test library). Code and documents outside `base/` are under the MIT licence, see [`LICENSE`](LICENSE).
