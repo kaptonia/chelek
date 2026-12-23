@@ -2,9 +2,19 @@
 
 [中文](README.md) | English
 
-Chelek is a desktop client for companies that live on chain. A company is a contract with no owner. Its seats record each shareholder's share. Revenue is split among the shareholders by the seats of the moment it is booked, and the company may retain a part of it. The capital in the company wallet is paid in by the shareholders, and any one of them can sweep it back at any time, split among all shareholders by the seats of that moment. A company has no private key: everything done in its name is written as a proposal and put to the shareholders. An ordinary proposal passes when its veto period ends with no veto; a proposal that changes the company's structure also needs seats holding more than half to agree. Seats can be transferred, and bought and sold through the company's own book. A company can stand on several chains at once, with a complete copy on each.
+**The Cooperation and Property Rights Protocol**
 
-The client drafts proposals for shareholders and managers, checks every item, reads the chain, says plainly where each contract stands now, and sends the user's own transactions. It has no server and holds no one's money.
+Chelek is an on-chain protocol of cooperation and property rights: how several people pay in together, decide together and each own what comes of it is written in contracts. Its basic form is the company, and a company is a contract with no owner.
+
+**Seats and revenue.** Seats record each shareholder's share. Revenue is split among the shareholders by the seats of the moment it is booked, and the company may retain a part of it. Seats can be transferred, and bought and sold through the company's own book.
+
+**Capital.** The capital in the company wallet is paid in by the shareholders. Any one of them can sweep it back at any time, split among all shareholders by the seats of that moment.
+
+**Decisions.** A company has no private key: everything done in its name is written as a proposal and put to the shareholders. An ordinary proposal passes when its veto period ends with no veto. A proposal that changes the company's structure also needs seats holding more than half to agree.
+
+**Several chains.** A company can stand on several chains at once, with a complete copy on each.
+
+This repository is the home of the protocol's specifications, its standard contracts and its desktop client. The client drafts proposals for shareholders and managers, checks every item, reads the chain, says plainly where each contract stands now, and sends the user's own transactions. It has no server and holds no one's money.
 
 ## Status
 
