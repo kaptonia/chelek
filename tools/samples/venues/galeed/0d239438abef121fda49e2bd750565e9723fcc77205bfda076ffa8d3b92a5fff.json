@@ -1,0 +1,1 @@
+["function publish(bytes)","function setStatus(bool)","function anchorCarried(bytes32,bytes)","function anchorCarriedMany(bytes32[],bytes[])","event Published(address,bytes32,bytes)","event StatusChanged(address,bool)","event Anchored(address,bytes32,bytes)"]

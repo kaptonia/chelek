@@ -1,0 +1,18 @@
+[package]
+name = "chelek-rules"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "The judgements drawn from readings and from nothing else: a proposal's state, whose copy a company is, a trade's stage and whether it may be signed for"
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-charter = { path = "../chelek-charter" }
+chelek-proposal = { path = "../chelek-proposal" }
+
+[[bin]]
+name = "ckr"
+path = "src/bin/ckr.rs"

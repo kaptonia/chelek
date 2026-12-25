@@ -1,0 +1,18 @@
+[package]
+name = "fakenode"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+name = "fakenode"
+path = "src/lib.rs"
+
+[dependencies]
+zikaron = { path = "../../vendor/zikaron-crates/crates/zikaron" }
+zikaron-anchor = { path = "../../vendor/zikaron-crates/crates/zikaron-anchor" }
+
+[[bin]]
+name = "chelek-fakenode"
+path = "src/main.rs"

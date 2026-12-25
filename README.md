@@ -20,7 +20,7 @@ Chelek 是一套链上的合作与产权协议：几个人怎样共同出资、�
 
 客户端还在开发，没有发布过版本；标准合约还没有部署到任何一条链上。
 
-这个仓库现在有两样：[`chelek.md`](chelek.md)（英文）讲这套协议为什么这样设计；`base/` 是 Chelek 自己的规范文本、参考实现、一致性语料与标准合约。`chelek.md` 是说明性的读物，行为以 `base/` 里的规范与合约为准。
+这个仓库有三样：[`chelek.md`](chelek.md)（英文）讲这套协议为什么这样设计；`base/` 是规范文本、参考实现、一致性语料与标准合约；`crates/` 是桌面客户端的源码，还在开发，没有窗口。`chelek.md` 是说明性的读物，行为以 `base/` 里的规范与合约为准。
 
 ## `base/` 里有什么
 
@@ -33,6 +33,8 @@ Chelek 是一套链上的合作与产权协议：几个人怎样共同出资、�
 | `base/chelek-conformance/` | 章程与提案两部规范各自的参考实现（Python）、量具约定与一致性语料（章程 537 例、提案 740 例），以及比对工具。任何实现都以与它逐字节同答为准 |
 | `base/chelek/standard/` | 标准合约的 Solidity 源码与 Foundry 测试（1,379 项）：公司、公司钱包、分红账本、交易簿、时间计算、多链登记六份。合约身份值见 `CODEHASH.md` |
 | `base/chelek/standard/lib/forge-std/` | Foundry 测试库（第三方，保留其原有许可） |
+| `base/docs/eravon-standard-v1.md`、`base/eravon-standard/src/interfaces.sol` | Eravon 的标准文档与合约接口，构建客户端时要读，取自 [Eravon](https://github.com/kaptonia/eravon) `v0.1.5.1`，逐字节相同 |
+| `base/galeed-core/contracts/` | Galeed 的继任簿合约源与合约身份值，构建客户端时要读，取自 [Galeed](https://github.com/kaptonia/galeed) `v0.1.4`，逐字节相同 |
 
 想先了解协议，读 [`chelek.md`](chelek.md)；要照着实现，从 [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) 与 [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md) 读起。
 

@@ -1,0 +1,20 @@
+[package]
+name = "chelek-proposal"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "chelek.proposal/1: one answer for one proposal file, its two digests, its four readings and the arguments it is posted with; library plus the `chp` command"
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+
+[[bin]]
+name = "chp"
+path = "src/bin/chp.rs"
+
+[[bin]]
+name = "ckp"
+path = "src/bin/ckp.rs"

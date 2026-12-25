@@ -20,7 +20,7 @@ This repository is the home of the protocol's specifications, its standard contr
 
 The client is in development and has no release yet. The standard contracts are deployed on no chain yet.
 
-This repository holds two things for now. [`chelek.md`](chelek.md) says why the protocol is built the way it is. `base/` holds Chelek's own specifications, reference implementations, conformance corpora and standard contracts. `chelek.md` is background reading; behaviour is decided by the specifications and contracts in `base/`.
+This repository holds three things. [`chelek.md`](chelek.md) says why the protocol is built the way it is. `base/` holds the specifications, reference implementations, conformance corpora and standard contracts. `crates/` holds the source of the desktop client, which is in development and has no window yet. `chelek.md` is background reading; behaviour is decided by the specifications and contracts in `base/`.
 
 ## What is in `base/`
 
@@ -33,6 +33,8 @@ This repository holds two things for now. [`chelek.md`](chelek.md) says why the 
 | `base/chelek-conformance/` | The reference implementation (Python) of each of the two specifications, the harness contracts, the conformance corpora (537 charter cases, 740 proposal cases) and the comparison tools. An implementation conforms when it answers byte for byte as these do |
 | `base/chelek/standard/` | The Solidity sources of the standard contracts and their Foundry tests (1,379): the company, the company wallet, the ledger, the book, the clock and the copies registry. The contracts' identity values are in `CODEHASH.md` |
 | `base/chelek/standard/lib/forge-std/` | The Foundry test library (third party, under its own licence) |
+| `base/docs/eravon-standard-v1.md`, `base/eravon-standard/src/interfaces.sol` | Eravon's standard document and contract interfaces, read when the client is built; from [Eravon](https://github.com/kaptonia/eravon) `v0.1.5.1`, byte for byte |
+| `base/galeed-core/contracts/` | The source of Galeed's succession book and the contracts' identity values, read when the client is built; from [Galeed](https://github.com/kaptonia/galeed) `v0.1.4`, byte for byte |
 
 To understand the protocol, read [`chelek.md`](chelek.md). To implement it, start from [`base/chelek-conformance/README.md`](base/chelek-conformance/README.md) and [`base/docs/chelek-standard-v1.md`](base/docs/chelek-standard-v1.md).
 

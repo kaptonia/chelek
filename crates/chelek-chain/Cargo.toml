@@ -1,0 +1,23 @@
+[package]
+name = "chelek-chain"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-net = { path = "../chelek-net" }
+chelek-os = { path = "../chelek-os" }
+chelek-glue = { path = "../chelek-glue" }
+chelek-seal = { path = "../chelek-seal" }
+zikaron = { path = "../../vendor/zikaron-crates/crates/zikaron" }
+zikaron-net = { path = "../../vendor/zikaron-crates/crates/zikaron-net" }
+zikaron-anchor = { path = "../../vendor/zikaron-crates/crates/zikaron-anchor" }
+zikaron-send = { path = "../../vendor/zikaron-crates/crates/zikaron-send" }
+zikaron-together = { path = "../../vendor/zikaron-crates/crates/zikaron-together" }
+
+[dev-dependencies]
+fakenode = { path = "../../tools/fakenode" }

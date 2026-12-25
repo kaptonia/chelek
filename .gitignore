@@ -1,0 +1,7 @@
+target/
+
+# Packaging output
+dist/
+
+# Finder's folder notes
+.DS_Store

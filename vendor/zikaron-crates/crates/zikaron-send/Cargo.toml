@@ -1,0 +1,16 @@
+[package]
+name = "zikaron-send"
+version = "0.2.4"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+zikaron = { path = "../zikaron" }
+zikaron-net = { path = "../zikaron-net" }
+zikaron-glue = { path = "../zikaron-glue" }
+zikaron-os = { path = "../zikaron-os" }
+zikaron-anchor = { path = "../zikaron-anchor" }
+zikaron-seal = { path = "../zikaron-seal" }
+
+[dev-dependencies]
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }

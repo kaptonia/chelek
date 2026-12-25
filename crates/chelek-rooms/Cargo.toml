@@ -1,0 +1,18 @@
+[package]
+name = "chelek-rooms"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-proposal = { path = "../chelek-proposal" }
+chelek-rules = { path = "../chelek-rules" }
+chelek-store = { path = "../chelek-store" }
+chelek-vault = { path = "../chelek-vault" }
+chelek-company = { path = "../chelek-company" }
+chelek-motion = { path = "../chelek-motion" }
+chelek-casepost = { path = "../chelek-casepost" }

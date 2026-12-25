@@ -1,0 +1,17 @@
+[package]
+name = "chelek-literals"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "Family literal registry and fixed constants: the registry is the contract the checker reads"
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-os = { path = "../chelek-os" }
+chelek-glue = { path = "../chelek-glue" }
+unicode-normalization = "0.1"
+
+[[bin]]
+name = "chelek-literals-check"
+path = "src/bin/chelek-literals-check.rs"

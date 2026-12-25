@@ -1,0 +1,12 @@
+[package]
+name = "zikaron-kit"
+version = "0.2.4"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+zikaron = { path = "../zikaron" }
+
+[[bin]]
+name = "zkk"
+path = "src/bin/zkk.rs"

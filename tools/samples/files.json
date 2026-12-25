@@ -1,0 +1,77 @@
+{
+ "schema": "chelek-samples/1",
+ "files": [
+  {
+   "file": "files/contribution-three-calls.json",
+   "sample": "样张一",
+   "bytes": 535,
+   "sha256": "235fc2ce6d15656225af99ed1b48e6117b2c720f1063359c2f09293a4d7551b5",
+   "chp": {
+    "contribution": true,
+    "digest": "0x945d6f9efb10fbf79c2fb5fc1db551d042b47163e01d0fb9185fb0182eac930d",
+    "gated": false,
+    "ok": true,
+    "priced": false,
+    "proposalHash": "0x235fc2ce6d15656225af99ed1b48e6117b2c720f1063359c2f09293a4d7551b5",
+    "structural": false
+   }
+  },
+  {
+   "file": "files/contribution-one-call.json",
+   "sample": "样张一",
+   "bytes": 591,
+   "sha256": "79697b40affb4ed59dc322e4665f00a1b9d05d462e0274d0d56d4d4d6281b371",
+   "chp": {
+    "contribution": true,
+    "digest": "0xef581dc65fb981d8c700ff36e20916b070b5e0fa62e9bd2778e26ad155d77dda",
+    "gated": false,
+    "ok": true,
+    "priced": false,
+    "proposalHash": "0x79697b40affb4ed59dc322e4665f00a1b9d05d462e0274d0d56d4d4d6281b371",
+    "structural": false
+   }
+  },
+  {
+   "file": "files/record-copies.json",
+   "sample": "样张二",
+   "bytes": 575,
+   "sha256": "f4917683c5e48bfcc4c9f82c9d5ce79f99f30526f6b2e2f502abc1d81f51a71a",
+   "chp": {
+    "contribution": false,
+    "digest": "0x12588dcda32db9da1a7618b75d65ee3ef276790ac82ee6d52d406546925fef58",
+    "gated": false,
+    "ok": true,
+    "priced": false,
+    "proposalHash": "0xf4917683c5e48bfcc4c9f82c9d5ce79f99f30526f6b2e2f502abc1d81f51a71a",
+    "structural": true
+   }
+  },
+  {
+   "file": "files/subscription-issue.json",
+   "sample": "样张三",
+   "bytes": 847,
+   "sha256": "ec2d1248664e829c4a88598447c6220be71883a880706a3ac69e861c0ec02970",
+   "chp": {
+    "contribution": false,
+    "digest": "0x7b46c4984a1b837fa69634c9e38b97af451009ae1b074c6e0c18e093de41783c",
+    "gated": true,
+    "ok": true,
+    "priced": false,
+    "proposalHash": "0xec2d1248664e829c4a88598447c6220be71883a880706a3ac69e861c0ec02970",
+    "structural": true
+   }
+  },
+  {
+   "file": "files/receipt-signer1.json",
+   "sample": "样张四",
+   "bytes": 305,
+   "sha256": "1182aa8cf89c0c401c37e70f9f032b47e4aba77d7f557de6ec0ed65da93af72b"
+  },
+  {
+   "file": "files/receipt-signer2.json",
+   "sample": "样张四",
+   "bytes": 305,
+   "sha256": "01b3ea67d86e49b54dd09d250907bb4835575bff0b972255a46dd316b4753645"
+  }
+ ]
+}

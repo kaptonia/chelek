@@ -1,0 +1,12 @@
+[package]
+name = "zikaron-store"
+version = "0.2.4"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+zikaron-os = { path = "../zikaron-os" }
+
+[[bin]]
+name = "zks"
+path = "src/bin/zks.rs"

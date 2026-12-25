@@ -1,0 +1,16 @@
+[package]
+name = "chelek-record"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-chain = { path = "../chelek-chain" }
+chelek-face = { path = "../chelek-face" }
+chelek-glue = { path = "../chelek-glue" }
+chelek-recordkit = { path = "../chelek-recordkit" }
+chelek-os = { path = "../chelek-os" }
+zikaron = { path = "../../vendor/zikaron-crates/crates/zikaron" }

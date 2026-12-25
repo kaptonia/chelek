@@ -1,0 +1,23 @@
+[package]
+name = "chelek-scan"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-standard = { path = "../chelek-standard" }
+chelek-chain = { path = "../chelek-chain" }
+chelek-os = { path = "../chelek-os" }
+chelek-send = { path = "../chelek-send" }
+chelek-seal = { path = "../chelek-seal" }
+chelek-store = { path = "../chelek-store" }
+
+[dev-dependencies]
+chelek-charter = { path = "../chelek-charter" }
+chelek-proposal = { path = "../chelek-proposal" }
+chelek-rules = { path = "../chelek-rules" }
+fakenode = { path = "../../tools/fakenode" }

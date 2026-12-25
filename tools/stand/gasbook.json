@@ -1,0 +1,1941 @@
+{
+  "schema": "chelek-gasbook/1",
+  "txCap": 16777216,
+  "step": 200,
+  "rules": "prague,底费零;每一问都是冷的",
+  "rows": [
+    {
+      "group": "部署",
+      "action": "继任簿",
+      "how": "盐加初始码,经公共部署器",
+      "least": 254449,
+      "paid": 251487,
+      "calldata": 971
+    },
+    {
+      "group": "部署",
+      "action": "ChelekClock",
+      "how": "盐加初始码,经公共部署器",
+      "least": 544597,
+      "paid": 537395,
+      "calldata": 2294
+    },
+    {
+      "group": "部署",
+      "action": "ChelekCopies",
+      "how": "盐加初始码,经公共部署器",
+      "least": 302280,
+      "paid": 298705,
+      "calldata": 1188
+    },
+    {
+      "group": "部署",
+      "action": "ChelekWallet",
+      "how": "盐加初始码,经公共部署器",
+      "least": 615897,
+      "paid": 607789,
+      "calldata": 2615
+    },
+    {
+      "group": "部署",
+      "action": "ChelekLedger",
+      "how": "盐加初始码,经公共部署器",
+      "least": 247119,
+      "paid": 244255,
+      "calldata": 937
+    },
+    {
+      "group": "部署",
+      "action": "Chelek",
+      "how": "盐加初始码,经公共部署器",
+      "least": 5374920,
+      "paid": 5299514,
+      "calldata": 30476
+    },
+    {
+      "group": "部署",
+      "action": "ChelekBook",
+      "how": "盐加初始码,经公共部署器",
+      "least": 3341232,
+      "paid": 3293852,
+      "calldata": 15656
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "一周一分钟,1 位股东",
+      "least": 817153,
+      "paid": 775205,
+      "calldata": 2276
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "一周一分钟,1 位股东,代理先部署",
+      "least": 676764,
+      "paid": 644546,
+      "calldata": 1540
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "一周一分钟,3 位股东",
+      "least": 1046756,
+      "paid": 1004821,
+      "calldata": 2404
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "一周一分钟,3 位股东,代理先部署",
+      "least": 910037,
+      "paid": 874161,
+      "calldata": 1668
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "一周一分钟,10 位股东",
+      "least": 1859770,
+      "paid": 1817821,
+      "calldata": 2852
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "一周一分钟,10 位股东,代理先部署",
+      "least": 1735742,
+      "paid": 1687049,
+      "calldata": 2116
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "办公时段,1 位股东",
+      "least": 1079498,
+      "paid": 1037553,
+      "calldata": 2276
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "办公时段,1 位股东,代理先部署",
+      "least": 943190,
+      "paid": 906894,
+      "calldata": 1540
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "办公时段,3 位股东",
+      "least": 1309160,
+      "paid": 1267193,
+      "calldata": 2404
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "办公时段,3 位股东,代理先部署",
+      "least": 1176453,
+      "paid": 1136509,
+      "calldata": 1668
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "办公时段,10 位股东",
+      "least": 2122143,
+      "paid": 2080169,
+      "calldata": 2852
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "办公时段,10 位股东,代理先部署",
+      "least": 2002271,
+      "paid": 1949397,
+      "calldata": 2116
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "全周,1 位股东",
+      "least": 1608387,
+      "paid": 1566413,
+      "calldata": 2276
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "全周,1 位股东,代理先部署",
+      "least": 1480228,
+      "paid": 1435754,
+      "calldata": 1540
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "全周,3 位股东",
+      "least": 1837981,
+      "paid": 1796053,
+      "calldata": 2404
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "全周,3 位股东,代理先部署",
+      "least": 1713587,
+      "paid": 1665369,
+      "calldata": 1668
+    },
+    {
+      "group": "创立",
+      "action": "部署、创立、开簿合成一笔",
+      "how": "全周,10 位股东",
+      "least": 2651012,
+      "paid": 2609029,
+      "calldata": 2852
+    },
+    {
+      "group": "创立",
+      "action": "创立单发",
+      "how": "全周,10 位股东,代理先部署",
+      "least": 2539218,
+      "paid": 2478257,
+      "calldata": 2116
+    },
+    {
+      "group": "部署",
+      "action": "公司代理",
+      "how": "55 字节",
+      "least": 63730,
+      "paid": 63532,
+      "calldata": 87
+    },
+    {
+      "group": "发出",
+      "action": "改值守时段",
+      "how": "全周的表",
+      "least": 1461932,
+      "paid": 1417810,
+      "calldata": 1796
+    },
+    {
+      "group": "执行",
+      "action": "改值守时段",
+      "how": "全周的表",
+      "least": 324711,
+      "paid": 297424,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "任命",
+      "how": "一个标签",
+      "least": 588091,
+      "paid": 557278,
+      "calldata": 644
+    },
+    {
+      "group": "执行",
+      "action": "任命",
+      "how": "一个标签",
+      "least": 179035,
+      "paid": 154518,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "留成",
+      "how": "一成,不设上限",
+      "least": 522494,
+      "paid": 492722,
+      "calldata": 580
+    },
+    {
+      "group": "执行",
+      "action": "留成",
+      "how": "一成,不设上限",
+      "least": 125378,
+      "paid": 101632,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "多链登记",
+      "how": "record",
+      "least": 522707,
+      "paid": 492944,
+      "calldata": 516
+    },
+    {
+      "group": "执行",
+      "action": "多链登记",
+      "how": "record",
+      "least": 185968,
+      "paid": 161265,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "多链登记",
+      "how": "strike",
+      "least": 499881,
+      "paid": 470390,
+      "calldata": 484
+    },
+    {
+      "group": "执行",
+      "action": "多链登记",
+      "how": "strike",
+      "least": 114641,
+      "paid": 88765,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "额度",
+      "how": "allow",
+      "least": 537996,
+      "paid": 507877,
+      "calldata": 548
+    },
+    {
+      "group": "执行",
+      "action": "额度",
+      "how": "allow",
+      "least": 132190,
+      "paid": 108317,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "出资",
+      "how": "fund",
+      "least": 613295,
+      "paid": 582060,
+      "calldata": 740
+    },
+    {
+      "group": "执行",
+      "action": "出资",
+      "how": "fund",
+      "least": 249306,
+      "paid": 194597,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "席位授权",
+      "how": "approveSeats",
+      "least": 522511,
+      "paid": 492740,
+      "calldata": 516
+    },
+    {
+      "group": "执行",
+      "action": "席位授权",
+      "how": "approveSeats",
+      "least": 151851,
+      "paid": 118018,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "经持股链否决",
+      "how": "一层,路径 0 段",
+      "least": 113495,
+      "paid": 86932,
+      "calldata": 132
+    },
+    {
+      "group": "发出",
+      "action": "赞成上层提案",
+      "how": "affirm",
+      "least": 479412,
+      "paid": 450194,
+      "calldata": 484
+    },
+    {
+      "group": "执行",
+      "action": "赞成上层提案",
+      "how": "affirm",
+      "least": 202963,
+      "paid": 157010,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "指定继任公司",
+      "how": "setSuccessor",
+      "least": 499789,
+      "paid": 470294,
+      "calldata": 484
+    },
+    {
+      "group": "执行",
+      "action": "指定继任公司",
+      "how": "setSuccessor",
+      "least": 110402,
+      "paid": 86875,
+      "calldata": 36
+    },
+    {
+      "group": "名册",
+      "action": "转让",
+      "how": "部分,给新股东",
+      "least": 228045,
+      "paid": 202755,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "转让",
+      "how": "部分,给现有股东",
+      "least": 142812,
+      "paid": 118837,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "转让",
+      "how": "全部,给新股东",
+      "least": 216719,
+      "paid": 179211,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "席位授权",
+      "how": "从零设",
+      "least": 85119,
+      "paid": 65526,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "席位授权",
+      "how": "归零",
+      "least": 67688,
+      "paid": 51836,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "凭授权转让",
+      "how": "给新股东",
+      "least": 234414,
+      "paid": 208945,
+      "calldata": 100
+    },
+    {
+      "group": "名册",
+      "action": "绑定",
+      "how": "只写出资钱包",
+      "least": 87981,
+      "paid": 67805,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "绑定",
+      "how": "出资钱包与收款地址",
+      "least": 108402,
+      "paid": 84996,
+      "calldata": 68
+    },
+    {
+      "group": "名册",
+      "action": "接受出资",
+      "how": "头一次",
+      "least": 83849,
+      "paid": 64507,
+      "calldata": 36
+    },
+    {
+      "group": "名册",
+      "action": "罢免",
+      "how": "",
+      "least": 73730,
+      "paid": 56564,
+      "calldata": 36
+    },
+    {
+      "group": "换钥",
+      "action": "读现行钥",
+      "how": "没有换过",
+      "least": 26256,
+      "paid": 26249,
+      "calldata": 36
+    },
+    {
+      "group": "换钥",
+      "action": "声明",
+      "how": "",
+      "least": 74418,
+      "paid": 74397,
+      "calldata": 36
+    },
+    {
+      "group": "换钥",
+      "action": "接任",
+      "how": "",
+      "least": 98525,
+      "paid": 93641,
+      "calldata": 36
+    },
+    {
+      "group": "换钥",
+      "action": "读现行钥",
+      "how": "换过一次",
+      "least": 26257,
+      "paid": 26253,
+      "calldata": 36
+    },
+    {
+      "group": "换钥",
+      "action": "接手旧钥的席位",
+      "how": "全部",
+      "least": 221227,
+      "paid": 183627,
+      "calldata": 100
+    },
+    {
+      "group": "发出",
+      "action": "支出",
+      "how": "1 条,平常币",
+      "least": 540681,
+      "paid": 510504,
+      "calldata": 548
+    },
+    {
+      "group": "执行",
+      "action": "支出",
+      "how": "1 条,收款方原无该币,平常币",
+      "least": 147328,
+      "paid": 123220,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "支出",
+      "how": "2 条,平常币",
+      "least": 684376,
+      "paid": 652065,
+      "calldata": 836
+    },
+    {
+      "group": "执行",
+      "action": "支出",
+      "how": "2 条,收款方原无该币,平常币",
+      "least": 180814,
+      "paid": 156199,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "支出",
+      "how": "10 条,平常币",
+      "least": 1839908,
+      "paid": 1789744,
+      "calldata": 3140
+    },
+    {
+      "group": "执行",
+      "action": "支出",
+      "how": "10 条,收款方原无该币,平常币",
+      "least": 570486,
+      "paid": 539740,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "注资",
+      "how": "只有每席金额,平常币",
+      "least": 420291,
+      "paid": 392081,
+      "calldata": 260
+    },
+    {
+      "group": "表决",
+      "action": "否决",
+      "how": "平常币",
+      "least": 73745,
+      "paid": 56590,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "静默即过,平常币",
+      "least": 66601,
+      "paid": 50992,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "注资",
+      "how": "3 位股东,平常币",
+      "least": 208797,
+      "paid": 163901,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "1 位接收方,不收款,平常币",
+      "least": 487860,
+      "paid": 458590,
+      "calldata": 388
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,1 位接收方,不收款,平常币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,1 位接收方,不收款,平常币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,1 位接收方,不收款,平常币",
+      "least": 257749,
+      "paid": 212067,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,1 位接收方,不收款,平常币",
+      "least": 103401,
+      "paid": 80005,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,1 位接收方,不收款,平常币",
+      "least": 246634,
+      "paid": 196364,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "10 位接收方,不收款,平常币",
+      "least": 1171428,
+      "paid": 1131611,
+      "calldata": 1540
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,10 位接收方,不收款,平常币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,10 位接收方,不收款,平常币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,10 位接收方,不收款,平常币",
+      "least": 1409096,
+      "paid": 1345453,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,10 位接收方,不收款,平常币",
+      "least": 88456,
+      "paid": 68143,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,10 位接收方,不收款,平常币",
+      "least": 1395637,
+      "paid": 1327377,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "1 位接收方,收款,平常币",
+      "least": 515794,
+      "paid": 486055,
+      "calldata": 388
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,1 位接收方,收款,平常币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,1 位接收方,收款,平常币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "付款方同意",
+      "how": "1 位接收方,收款,平常币",
+      "least": 88279,
+      "paid": 68065,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,1 位接收方,收款,平常币",
+      "least": 308664,
+      "paid": 262122,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,1 位接收方,收款,平常币",
+      "least": 88456,
+      "paid": 68143,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,1 位接收方,收款,平常币",
+      "least": 295134,
+      "paid": 244046,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "10 位接收方,收款,平常币",
+      "least": 1373663,
+      "paid": 1330731,
+      "calldata": 1540
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,10 位接收方,收款,平常币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,10 位接收方,收款,平常币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "付款方同意",
+      "how": "10 位接收方,收款,平常币",
+      "least": 88279,
+      "paid": 68065,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,10 位接收方,收款,平常币",
+      "least": 1563667,
+      "paid": 1497572,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,10 位接收方,收款,平常币",
+      "least": 88456,
+      "paid": 68143,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,10 位接收方,收款,平常币",
+      "least": 1550152,
+      "paid": 1479496,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "领取",
+      "how": "该币第一次入账就在这一笔里,平常币",
+      "least": 253505,
+      "paid": 207861,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "该币第一次,平常币",
+      "least": 163096,
+      "paid": 138758,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "没有新到的,平常币",
+      "least": 64354,
+      "paid": 49107,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "领取",
+      "how": "已全部入账,平常币",
+      "least": 165605,
+      "paid": 128972,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "代领",
+      "how": "已全部入账,平常币",
+      "least": 166742,
+      "paid": 129792,
+      "calldata": 68
+    },
+    {
+      "group": "钱",
+      "action": "领取",
+      "how": "途中先入账,平常币",
+      "least": 206311,
+      "paid": 161444,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "其后,平常币",
+      "least": 130761,
+      "paid": 106955,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "扫回",
+      "how": "含入账,平常币",
+      "least": 159907,
+      "paid": 129655,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "归集",
+      "how": "平常币",
+      "least": 75240,
+      "paid": 57788,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "留成设着上限,平常币",
+      "least": 219663,
+      "paid": 174521,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "币的授权",
+      "how": "平常币",
+      "least": 46047,
+      "paid": 45877,
+      "calldata": 68
+    },
+    {
+      "group": "合笔",
+      "action": "入账加执行",
+      "how": "平常币",
+      "least": 327562,
+      "paid": 263376,
+      "calldata": 516
+    },
+    {
+      "group": "交易簿",
+      "action": "开簿",
+      "how": "平常币",
+      "least": 124433,
+      "paid": 102305,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "挂单",
+      "how": "未署,平常币",
+      "least": 286159,
+      "paid": 259887,
+      "calldata": 196
+    },
+    {
+      "group": "交易簿",
+      "action": "卖出",
+      "how": "3 席进 1 张,买方是新股东,平常币",
+      "least": 323613,
+      "paid": 276971,
+      "calldata": 292
+    },
+    {
+      "group": "交易簿",
+      "action": "取回挂单",
+      "how": "过了末秒,平常币",
+      "least": 115025,
+      "paid": 89067,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "认购",
+      "how": "未署,平常币",
+      "least": 365800,
+      "paid": 338422,
+      "calldata": 196
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "未署,付款,1 位新股东,平常币",
+      "least": 422871,
+      "paid": 343572,
+      "calldata": 100
+    },
+    {
+      "group": "交易簿",
+      "action": "退回认购",
+      "how": "过了末秒,平常币",
+      "least": 97623,
+      "paid": 75415,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "挂单(署签收人)",
+      "how": "1 位签收人,平常币",
+      "least": 336071,
+      "paid": 309142,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "冻结",
+      "how": "1 位签收人,平常币",
+      "least": 377487,
+      "paid": 327442,
+      "calldata": 228
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "freeze 立的,收方是新股东,1 位签收人,平常币",
+      "least": 309464,
+      "paid": 246814,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "卖进署签收人的挂单",
+      "how": "1 位签收人,平常币",
+      "least": 520930,
+      "paid": 469667,
+      "calldata": 132
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "sellAcross 立的,同笔付款,1 位签收人,平常币",
+      "least": 354071,
+      "paid": 300430,
+      "calldata": 260
+    },
+    {
+      "group": "合笔",
+      "action": "入账加过户",
+      "how": "1 位签收人,平常币",
+      "least": 485503,
+      "paid": 408856,
+      "calldata": 740
+    },
+    {
+      "group": "交易簿",
+      "action": "解冻",
+      "how": "1 位签收人,平常币",
+      "least": 121652,
+      "paid": 93227,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "回到挂单,1 位签收人,平常币",
+      "least": 75865,
+      "paid": 58268,
+      "calldata": 36
+    },
+    {
+      "group": "合笔",
+      "action": "解冻加退回",
+      "how": "1 位签收人,平常币",
+      "least": 173003,
+      "paid": 136243,
+      "calldata": 516
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "挂单已过期,退给付款方,1 位签收人,平常币",
+      "least": 99787,
+      "paid": 77120,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "认购(署签收人)",
+      "how": "1 位签收人,平常币",
+      "least": 395818,
+      "paid": 367962,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "付款入股",
+      "how": "1 位签收人,平常币",
+      "least": 125367,
+      "paid": 101619,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "付款链,1 位新股东,1 位签收人,平常币",
+      "least": 398365,
+      "paid": 318930,
+      "calldata": 260
+    },
+    {
+      "group": "合笔",
+      "action": "入账加增发",
+      "how": "1 位签收人,平常币",
+      "least": 530549,
+      "paid": 427356,
+      "calldata": 740
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "其余链,没有锁款,1 位新股东,1 位签收人,平常币",
+      "least": 335141,
+      "paid": 256775,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "挂单(署签收人)",
+      "how": "8 位签收人,平常币",
+      "least": 487550,
+      "paid": 458264,
+      "calldata": 484
+    },
+    {
+      "group": "交易簿",
+      "action": "冻结",
+      "how": "8 位签收人,平常币",
+      "least": 546336,
+      "paid": 493664,
+      "calldata": 452
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "freeze 立的,收方是新股东,8 位签收人,平常币",
+      "least": 362399,
+      "paid": 299162,
+      "calldata": 1380
+    },
+    {
+      "group": "交易簿",
+      "action": "卖进署签收人的挂单",
+      "how": "8 位签收人,平常币",
+      "least": 520930,
+      "paid": 469667,
+      "calldata": 132
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "sellAcross 立的,同笔付款,8 位签收人,平常币",
+      "least": 407098,
+      "paid": 352728,
+      "calldata": 1380
+    },
+    {
+      "group": "合笔",
+      "action": "入账加过户",
+      "how": "8 位签收人,平常币",
+      "least": 539446,
+      "paid": 461370,
+      "calldata": 1860
+    },
+    {
+      "group": "交易簿",
+      "action": "解冻",
+      "how": "8 位签收人,平常币",
+      "least": 121652,
+      "paid": 93227,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "回到挂单,8 位签收人,平常币",
+      "least": 75865,
+      "paid": 58268,
+      "calldata": 36
+    },
+    {
+      "group": "合笔",
+      "action": "解冻加退回",
+      "how": "8 位签收人,平常币",
+      "least": 173003,
+      "paid": 136243,
+      "calldata": 516
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "挂单已过期,退给付款方,8 位签收人,平常币",
+      "least": 99787,
+      "paid": 77120,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "认购(署签收人)",
+      "how": "8 位签收人,平常币",
+      "least": 564619,
+      "paid": 534184,
+      "calldata": 484
+    },
+    {
+      "group": "交易簿",
+      "action": "付款入股",
+      "how": "8 位签收人,平常币",
+      "least": 178296,
+      "paid": 153917,
+      "calldata": 1380
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "付款链,1 位新股东,8 位签收人,平常币",
+      "least": 496301,
+      "paid": 415462,
+      "calldata": 1380
+    },
+    {
+      "group": "合笔",
+      "action": "入账加增发",
+      "how": "8 位签收人,平常币",
+      "least": 630104,
+      "paid": 524104,
+      "calldata": 1860
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "其余链,没有锁款,1 位新股东,8 位签收人,平常币",
+      "least": 390387,
+      "paid": 311044,
+      "calldata": 1380
+    },
+    {
+      "group": "发出",
+      "action": "支出",
+      "how": "1 条,代理结构的币",
+      "least": 540681,
+      "paid": 510504,
+      "calldata": 548
+    },
+    {
+      "group": "执行",
+      "action": "支出",
+      "how": "1 条,收款方原无该币,代理结构的币",
+      "least": 158471,
+      "paid": 134208,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "支出",
+      "how": "2 条,代理结构的币",
+      "least": 684376,
+      "paid": 652065,
+      "calldata": 836
+    },
+    {
+      "group": "执行",
+      "action": "支出",
+      "how": "2 条,收款方原无该币,代理结构的币",
+      "least": 194420,
+      "paid": 169675,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "支出",
+      "how": "10 条,代理结构的币",
+      "least": 1839908,
+      "paid": 1789744,
+      "calldata": 3140
+    },
+    {
+      "group": "执行",
+      "action": "支出",
+      "how": "10 条,收款方原无该币,代理结构的币",
+      "least": 604288,
+      "paid": 573120,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "注资",
+      "how": "只有每席金额,代理结构的币",
+      "least": 420291,
+      "paid": 392081,
+      "calldata": 260
+    },
+    {
+      "group": "表决",
+      "action": "否决",
+      "how": "代理结构的币",
+      "least": 73745,
+      "paid": 56590,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "静默即过,代理结构的币",
+      "least": 66601,
+      "paid": 50992,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "注资",
+      "how": "3 位股东,代理结构的币",
+      "least": 223591,
+      "paid": 178452,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "1 位接收方,不收款,代理结构的币",
+      "least": 487860,
+      "paid": 458590,
+      "calldata": 388
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,1 位接收方,不收款,代理结构的币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,1 位接收方,不收款,代理结构的币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,1 位接收方,不收款,代理结构的币",
+      "least": 257749,
+      "paid": 212067,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,1 位接收方,不收款,代理结构的币",
+      "least": 103401,
+      "paid": 80005,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,1 位接收方,不收款,代理结构的币",
+      "least": 246634,
+      "paid": 196364,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "10 位接收方,不收款,代理结构的币",
+      "least": 1171428,
+      "paid": 1131611,
+      "calldata": 1540
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,10 位接收方,不收款,代理结构的币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,10 位接收方,不收款,代理结构的币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,10 位接收方,不收款,代理结构的币",
+      "least": 1409096,
+      "paid": 1345453,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,10 位接收方,不收款,代理结构的币",
+      "least": 88456,
+      "paid": 68143,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,10 位接收方,不收款,代理结构的币",
+      "least": 1395637,
+      "paid": 1327377,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "1 位接收方,收款,代理结构的币",
+      "least": 515794,
+      "paid": 486055,
+      "calldata": 388
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,1 位接收方,收款,代理结构的币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,1 位接收方,收款,代理结构的币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "付款方同意",
+      "how": "1 位接收方,收款,代理结构的币",
+      "least": 88279,
+      "paid": 68065,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,1 位接收方,收款,代理结构的币",
+      "least": 319357,
+      "paid": 272639,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,1 位接收方,收款,代理结构的币",
+      "least": 88456,
+      "paid": 68143,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,1 位接收方,收款,代理结构的币",
+      "least": 305791,
+      "paid": 254563,
+      "calldata": 36
+    },
+    {
+      "group": "发出",
+      "action": "增发",
+      "how": "10 位接收方,收款,代理结构的币",
+      "least": 1373663,
+      "paid": 1330731,
+      "calldata": 1540
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "第一位,10 位接收方,收款,代理结构的币",
+      "least": 136470,
+      "paid": 112565,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "赞成",
+      "how": "其后,10 位接收方,收款,代理结构的币",
+      "least": 119113,
+      "paid": 95465,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "付款方同意",
+      "how": "10 位接收方,收款,代理结构的币",
+      "least": 88279,
+      "paid": 68065,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "未定局,2 位赞成人,10 位接收方,收款,代理结构的币",
+      "least": 1592838,
+      "paid": 1526242,
+      "calldata": 36
+    },
+    {
+      "group": "表决",
+      "action": "定局",
+      "how": "增发,2 位赞成人,10 位接收方,收款,代理结构的币",
+      "least": 88456,
+      "paid": 68143,
+      "calldata": 36
+    },
+    {
+      "group": "执行",
+      "action": "增发",
+      "how": "已定局,10 位接收方,收款,代理结构的币",
+      "least": 1579294,
+      "paid": 1508166,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "领取",
+      "how": "该币第一次入账就在这一笔里,代理结构的币",
+      "least": 264661,
+      "paid": 218849,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "该币第一次,代理结构的币",
+      "least": 170129,
+      "paid": 145727,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "没有新到的,代理结构的币",
+      "least": 71318,
+      "paid": 54682,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "领取",
+      "how": "已全部入账,代理结构的币",
+      "least": 176768,
+      "paid": 137763,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "代领",
+      "how": "已全部入账,代理结构的币",
+      "least": 177838,
+      "paid": 138583,
+      "calldata": 68
+    },
+    {
+      "group": "钱",
+      "action": "领取",
+      "how": "途中先入账,代理结构的币",
+      "least": 217518,
+      "paid": 172432,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "其后,代理结构的币",
+      "least": 137920,
+      "paid": 113924,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "扫回",
+      "how": "含入账,代理结构的币",
+      "least": 171407,
+      "paid": 141112,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "归集",
+      "how": "代理结构的币",
+      "least": 86423,
+      "paid": 66578,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "入账",
+      "how": "留成设着上限,代理结构的币",
+      "least": 230817,
+      "paid": 185509,
+      "calldata": 36
+    },
+    {
+      "group": "钱",
+      "action": "币的授权",
+      "how": "代理结构的币",
+      "least": 59926,
+      "paid": 59364,
+      "calldata": 68
+    },
+    {
+      "group": "合笔",
+      "action": "入账加执行",
+      "how": "代理结构的币",
+      "least": 341028,
+      "paid": 276852,
+      "calldata": 516
+    },
+    {
+      "group": "交易簿",
+      "action": "开簿",
+      "how": "代理结构的币",
+      "least": 124424,
+      "paid": 102293,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "挂单",
+      "how": "未署,代理结构的币",
+      "least": 296857,
+      "paid": 270404,
+      "calldata": 196
+    },
+    {
+      "group": "交易簿",
+      "action": "卖出",
+      "how": "3 席进 1 张,买方是新股东,代理结构的币",
+      "least": 334341,
+      "paid": 287490,
+      "calldata": 292
+    },
+    {
+      "group": "交易簿",
+      "action": "取回挂单",
+      "how": "过了末秒,代理结构的币",
+      "least": 125740,
+      "paid": 97482,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "认购",
+      "how": "未署,代理结构的币",
+      "least": 376546,
+      "paid": 348939,
+      "calldata": 196
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "未署,付款,1 位新股东,代理结构的币",
+      "least": 433566,
+      "paid": 354091,
+      "calldata": 100
+    },
+    {
+      "group": "交易簿",
+      "action": "退回认购",
+      "how": "过了末秒,代理结构的币",
+      "least": 108320,
+      "paid": 84887,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "挂单(署签收人)",
+      "how": "1 位签收人,代理结构的币",
+      "least": 346780,
+      "paid": 319659,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "冻结",
+      "how": "1 位签收人,代理结构的币",
+      "least": 377487,
+      "paid": 327442,
+      "calldata": 228
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "freeze 立的,收方是新股东,1 位签收人,代理结构的币",
+      "least": 309464,
+      "paid": 246814,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "卖进署签收人的挂单",
+      "how": "1 位签收人,代理结构的币",
+      "least": 520930,
+      "paid": 469667,
+      "calldata": 132
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "sellAcross 立的,同笔付款,1 位签收人,代理结构的币",
+      "least": 364747,
+      "paid": 310949,
+      "calldata": 260
+    },
+    {
+      "group": "合笔",
+      "action": "入账加过户",
+      "how": "1 位签收人,代理结构的币",
+      "least": 496690,
+      "paid": 419844,
+      "calldata": 740
+    },
+    {
+      "group": "交易簿",
+      "action": "解冻",
+      "how": "1 位签收人,代理结构的币",
+      "least": 121652,
+      "paid": 93227,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "回到挂单,1 位签收人,代理结构的币",
+      "least": 75865,
+      "paid": 58268,
+      "calldata": 36
+    },
+    {
+      "group": "合笔",
+      "action": "解冻加退回",
+      "how": "1 位签收人,代理结构的币",
+      "least": 173003,
+      "paid": 136243,
+      "calldata": 516
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "挂单已过期,退给付款方,1 位签收人,代理结构的币",
+      "least": 110511,
+      "paid": 87018,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "认购(署签收人)",
+      "how": "1 位签收人,代理结构的币",
+      "least": 406576,
+      "paid": 378479,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "付款入股",
+      "how": "1 位签收人,代理结构的币",
+      "least": 135949,
+      "paid": 112138,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "付款链,1 位新股东,1 位签收人,代理结构的币",
+      "least": 409045,
+      "paid": 329449,
+      "calldata": 260
+    },
+    {
+      "group": "合笔",
+      "action": "入账加增发",
+      "how": "1 位签收人,代理结构的币",
+      "least": 541757,
+      "paid": 438344,
+      "calldata": 740
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "其余链,没有锁款,1 位新股东,1 位签收人,代理结构的币",
+      "least": 335141,
+      "paid": 256775,
+      "calldata": 260
+    },
+    {
+      "group": "交易簿",
+      "action": "挂单(署签收人)",
+      "how": "8 位签收人,代理结构的币",
+      "least": 498191,
+      "paid": 468781,
+      "calldata": 484
+    },
+    {
+      "group": "交易簿",
+      "action": "冻结",
+      "how": "8 位签收人,代理结构的币",
+      "least": 546336,
+      "paid": 493664,
+      "calldata": 452
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "freeze 立的,收方是新股东,8 位签收人,代理结构的币",
+      "least": 362399,
+      "paid": 299162,
+      "calldata": 1380
+    },
+    {
+      "group": "交易簿",
+      "action": "卖进署签收人的挂单",
+      "how": "8 位签收人,代理结构的币",
+      "least": 520930,
+      "paid": 469667,
+      "calldata": 132
+    },
+    {
+      "group": "交易簿",
+      "action": "过户",
+      "how": "sellAcross 立的,同笔付款,8 位签收人,代理结构的币",
+      "least": 417656,
+      "paid": 363222,
+      "calldata": 1380
+    },
+    {
+      "group": "合笔",
+      "action": "入账加过户",
+      "how": "8 位签收人,代理结构的币",
+      "least": 550527,
+      "paid": 472333,
+      "calldata": 1860
+    },
+    {
+      "group": "交易簿",
+      "action": "解冻",
+      "how": "8 位签收人,代理结构的币",
+      "least": 121652,
+      "paid": 93227,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "回到挂单,8 位签收人,代理结构的币",
+      "least": 75865,
+      "paid": 58268,
+      "calldata": 36
+    },
+    {
+      "group": "合笔",
+      "action": "解冻加退回",
+      "how": "8 位签收人,代理结构的币",
+      "least": 173003,
+      "paid": 136243,
+      "calldata": 516
+    },
+    {
+      "group": "交易簿",
+      "action": "退回价款",
+      "how": "挂单已过期,退给付款方,8 位签收人,代理结构的币",
+      "least": 110511,
+      "paid": 87018,
+      "calldata": 36
+    },
+    {
+      "group": "交易簿",
+      "action": "认购(署签收人)",
+      "how": "8 位签收人,代理结构的币",
+      "least": 575440,
+      "paid": 544701,
+      "calldata": 484
+    },
+    {
+      "group": "交易簿",
+      "action": "付款入股",
+      "how": "8 位签收人,代理结构的币",
+      "least": 188908,
+      "paid": 164411,
+      "calldata": 1380
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "付款链,1 位新股东,8 位签收人,代理结构的币",
+      "least": 507025,
+      "paid": 425931,
+      "calldata": 1380
+    },
+    {
+      "group": "合笔",
+      "action": "入账加增发",
+      "how": "8 位签收人,代理结构的币",
+      "least": 641239,
+      "paid": 535042,
+      "calldata": 1860
+    },
+    {
+      "group": "交易簿",
+      "action": "认购的增发",
+      "how": "其余链,没有锁款,1 位新股东,8 位签收人,代理结构的币",
+      "least": 390387,
+      "paid": 311044,
+      "calldata": 1380
+    }
+  ],
+  "gates": [
+    {
+      "gate": "创立,全周,与部署、开簿合成一笔",
+      "at": 112,
+      "cap": 16777216,
+      "within": {
+        "n": 112,
+        "fits": true,
+        "least": 16633583
+      },
+      "over": {
+        "n": 113,
+        "fits": false,
+        "least": 16788909
+      }
+    },
+    {
+      "gate": "注资的执行,平常币",
+      "at": 547,
+      "cap": 16777216,
+      "within": {
+        "n": 547,
+        "fits": true,
+        "least": 16775894
+      },
+      "over": {
+        "n": 548,
+        "fits": false,
+        "least": 16806298
+      }
+    },
+    {
+      "gate": "注资的执行,代理结构的币",
+      "at": 512,
+      "cap": 16777216,
+      "within": {
+        "n": 512,
+        "fits": true,
+        "least": 16768848
+      },
+      "over": {
+        "n": 513,
+        "fits": false,
+        "least": 16801299
+      }
+    },
+    {
+      "gate": "增发的执行,不收款",
+      "at": 130,
+      "cap": 16777216,
+      "within": {
+        "n": 130,
+        "fits": true,
+        "least": 16715276
+      },
+      "over": {
+        "n": 131,
+        "fits": false,
+        "least": 16842901
+      }
+    },
+    {
+      "gate": "增发的执行,收款,代理结构的币",
+      "at": 117,
+      "cap": 16777216,
+      "within": {
+        "n": 117,
+        "fits": true,
+        "least": 16737244
+      },
+      "over": {
+        "n": 118,
+        "fits": false,
+        "least": 16878858
+      }
+    }
+  ]
+}

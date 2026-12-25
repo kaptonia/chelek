@@ -1,0 +1,67 @@
+# Build and test the workspace on every push to main and on every pull request. macOS and Linux must pass before a
+# change joins main; the Windows cell builds and tests the Windows implementation of the platform pieces, and is not
+# required until it has passed here and on a Windows machine. Started by hand (`workflow_dispatch`), only the `one`
+# job runs: on the named cell's image, `cargo test --locked --release` with the arguments given, to test again one
+# test that failed without testing the whole cell again. Builds and tests are release builds, the profile a shipped
+# binary uses (integer overflow checked).
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      cell:
+        description: The cell to run on
+        required: true
+        type: choice
+        options: [macos, linux, windows]
+      only:
+        description: Arguments for cargo test, split at spaces, for example "-p chelek-rules --test motion"
+        required: true
+        type: string
+
+jobs:
+  test:
+    if: github.event_name != 'workflow_dispatch'
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ !matrix.required }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macos
+            os: macos-latest
+            required: true
+          - name: linux
+            os: ubuntu-24.04
+            required: true
+          - name: windows
+            os: windows-latest
+            required: false
+    steps:
+      - uses: actions/checkout@v7
+      - name: build
+        run: cargo build --workspace --locked --release
+      - name: fetch every target's dependencies
+        run: cargo fetch --locked
+      - name: test
+        run: cargo test --workspace --locked --no-fail-fast --release
+
+  one:
+    if: github.event_name == 'workflow_dispatch'
+    name: ${{ inputs.cell }} only
+    runs-on: ${{ inputs.cell == 'macos' && 'macos-latest' || inputs.cell == 'linux' && 'ubuntu-24.04' || 'windows-latest' }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: fetch every target's dependencies
+        run: cargo fetch --locked
+      - name: test
+        shell: bash
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          read -ra only <<< "$ONLY"
+          cargo test --locked --release "${only[@]}"

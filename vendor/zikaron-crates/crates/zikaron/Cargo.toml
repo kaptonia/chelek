@@ -1,0 +1,14 @@
+[package]
+name = "zikaron"
+version = "0.2.4"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+k256 = { version = "0.13", default-features = false, features = ["ecdsa", "std"] }
+sha2 = "0.10"
+sha3 = "0.10"
+
+[[bin]]
+name = "zk1"
+path = "src/bin/zk1.rs"

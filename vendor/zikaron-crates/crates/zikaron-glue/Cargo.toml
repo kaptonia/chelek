@@ -1,0 +1,18 @@
+[package]
+name = "zikaron-glue"
+version = "0.2.4"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+zikaron = { path = "../zikaron" }
+zikaron-kit = { path = "../zikaron-kit" }
+zikaron-face = { path = "../zikaron-face" }
+zikaron-store = { path = "../zikaron-store" }
+zikaron-anchor = { path = "../zikaron-anchor" }
+zikaron-os = { path = "../zikaron-os" }
+unicode-normalization = "0.1.25"
+
+[[bin]]
+name = "zkg"
+path = "src/bin/zkg.rs"

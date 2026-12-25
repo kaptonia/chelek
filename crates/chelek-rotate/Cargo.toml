@@ -1,0 +1,20 @@
+[package]
+name = "chelek-rotate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek-literals = { path = "../chelek-literals" }
+chelek-rules = { path = "../chelek-rules" }
+chelek-standard = { path = "../chelek-standard" }
+chelek-chain = { path = "../chelek-chain" }
+chelek-store = { path = "../chelek-store" }
+chelek-vault = { path = "../chelek-vault" }
+chelek-company = { path = "../chelek-company" }
+chelek-fundset = { path = "../chelek-fundset" }
+chelek-motion = { path = "../chelek-motion" }
+chelek-trade = { path = "../chelek-trade" }
+chelek-copies = { path = "../chelek-copies" }

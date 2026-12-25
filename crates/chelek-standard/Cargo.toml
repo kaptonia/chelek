@@ -1,0 +1,20 @@
+[package]
+name = "chelek-standard"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "The one adapter written against the standard's contracts: which chain has them, which address is a company, every read and every write of them, and which contract refused and why"
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-charter = { path = "../chelek-charter" }
+chelek-proposal = { path = "../chelek-proposal" }
+chelek-rules = { path = "../chelek-rules" }
+chelek-chain = { path = "../chelek-chain" }
+
+[dev-dependencies]
+chelek-seal = { path = "../chelek-seal" }
+fakenode = { path = "../../tools/fakenode" }

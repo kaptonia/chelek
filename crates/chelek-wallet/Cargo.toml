@@ -1,0 +1,22 @@
+[package]
+name = "chelek-wallet"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-rules = { path = "../chelek-rules" }
+chelek-standard = { path = "../chelek-standard" }
+chelek-chain = { path = "../chelek-chain" }
+chelek-scan = { path = "../chelek-scan" }
+chelek-store = { path = "../chelek-store" }
+chelek-vault = { path = "../chelek-vault" }
+chelek-cli = { path = "../chelek-cli" }
+chelek-send = { path = "../chelek-send" }
+chelek-addrbook = { path = "../chelek-addrbook" }
+chelek-ethbridge = { path = "../chelek-ethbridge" }
+chelek-qr = { path = "../chelek-qr" }

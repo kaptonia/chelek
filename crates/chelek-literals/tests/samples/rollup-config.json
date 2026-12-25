@@ -1,0 +1,241 @@
+{
+ "schema": "chelek-rollup-config/1",
+ "chains": [
+  {
+   "chain": 84532,
+   "node": "https://84532.rpc.thirdweb.com",
+   "chainId": 84532,
+   "rollupConfig": {
+    "base": {
+     "azul": 1776708000,
+     "beryl": 1781805600,
+     "cobalt": 1790186400,
+     "denim": 1792605600
+    },
+    "batch_inbox_address": "0xff00000000000000000000000000000000084532",
+    "block_time": 2,
+    "canyon_time": 1699981200,
+    "chain_op_config": {
+     "eip1559Denominator": 50,
+     "eip1559DenominatorCanyon": 250,
+     "eip1559Elasticity": 10
+    },
+    "channel_timeout": 300,
+    "delta_time": 1703203200,
+    "deposit_contract_address": "0x49f53e41452c74589e85ca1677426ba426459e85",
+    "ecotone_time": 1708534800,
+    "fjord_time": 1716998400,
+    "genesis": {
+     "l1": {
+      "hash": "0xcac9a83291d4dec146d6f7f69ab2304f23f5be87b1789119a0c5b1e4482444ed",
+      "number": 4370868
+     },
+     "l2": {
+      "hash": "0x0dcc9e089e30b90ddfc55be9a37dd15bc551aeee999d2e2b51414c54eaf934e4",
+      "number": 0
+     },
+     "l2_time": 1695768288,
+     "system_config": {
+      "baseFeeScalar": null,
+      "batcherAddr": "0x6cdebe940bc0f26850285caca097c11c33103e47",
+      "blobBaseFeeScalar": null,
+      "daFootprintGasScalar": null,
+      "eip1559Denominator": null,
+      "eip1559Elasticity": null,
+      "gasLimit": 25000000,
+      "minBaseFee": null,
+      "operatorFeeConstant": null,
+      "operatorFeeScalar": null,
+      "overhead": "0x0000000000000000000000000000000000000000000000000000000000000834",
+      "scalar": "0x00000000000000000000000000000000000000000000000000000000000f4240"
+     }
+    },
+    "granite_channel_timeout": 50,
+    "granite_time": 1723478400,
+    "holocene_time": 1732633200,
+    "isthmus_time": 1744905600,
+    "jovian_time": 1763568001,
+    "l1_chain_id": 11155111,
+    "l1_system_config_address": "0xf272670eb55e895584501d564afeb048bed26194",
+    "l2_chain_id": 84532,
+    "max_sequencer_drift": 600,
+    "pectra_blob_schedule_time": 1742486400,
+    "protocol_versions_address": "0x79add5713b383daa0a138d3c4780c7a1804a8090",
+    "regolith_time": 1695768288,
+    "seq_window_size": 3600
+   }
+  },
+  {
+   "chain": 11155420,
+   "node": "https://11155420.rpc.thirdweb.com",
+   "chainId": 11155420,
+   "rollupConfig": {
+    "batch_inbox_address": "0xff00000000000000000000000000000011155420",
+    "block_time": 2,
+    "canyon_time": 1699981200,
+    "chain_op_config": {
+     "eip1559Denominator": 50,
+     "eip1559DenominatorCanyon": 250,
+     "eip1559Elasticity": 6
+    },
+    "channel_timeout": 300,
+    "delta_time": 1703203200,
+    "deposit_contract_address": "0x16fc5058f25648194471939df75cf27a2fdc48bc",
+    "ecotone_time": 1708534800,
+    "fjord_time": 1716998400,
+    "genesis": {
+     "l1": {
+      "hash": "0x48f520cf4ddaf34c8336e6e490632ea3cf1e5e93b0b2bc6e917557e31845371b",
+      "number": 4071408
+     },
+     "l2": {
+      "hash": "0x102de6ffb001480cc9b8b548fd05c34cd4f46ae4aa91759393db90ea0409887d",
+      "number": 0
+     },
+     "l2_time": 1691802540,
+     "system_config": {
+      "batcherAddr": "0x8f23bb38f531600e5d8fddaaec41f13fab46e98c",
+      "daFootprintGasScalar": 0,
+      "eip1559Params": "0x0000000000000000",
+      "gasLimit": 30000000,
+      "minBaseFee": 0,
+      "operatorFeeParams": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "overhead": "0x00000000000000000000000000000000000000000000000000000000000000bc",
+      "scalar": "0x00000000000000000000000000000000000000000000000000000000000a6fe0"
+     }
+    },
+    "granite_time": 1723478400,
+    "holocene_time": 1732633200,
+    "isthmus_time": 1744905600,
+    "jovian_time": 1763568001,
+    "karst_time": 1781712001,
+    "keep_karst_upgrade_gas": true,
+    "l1_chain_id": 11155111,
+    "l1_system_config_address": "0x034edd2a225f7f429a63e0f1d2084b9e0a93b538",
+    "l2_chain_id": 11155420,
+    "lagoon_time": 1796918401,
+    "max_sequencer_drift": 600,
+    "pectra_blob_schedule_time": 1742486400,
+    "regolith_time": 0,
+    "seq_window_size": 3600
+   }
+  },
+  {
+   "chain": 10,
+   "node": "https://10.rpc.thirdweb.com",
+   "chainId": 10,
+   "rollupConfig": {
+    "batch_inbox_address": "0xff00000000000000000000000000000000000010",
+    "block_time": 2,
+    "canyon_time": 1704992401,
+    "chain_op_config": {
+     "eip1559Denominator": 50,
+     "eip1559DenominatorCanyon": 250,
+     "eip1559Elasticity": 6
+    },
+    "channel_timeout": 300,
+    "delta_time": 1708560000,
+    "deposit_contract_address": "0xbeb5fc579115071764c7423a4f12edde41f106ed",
+    "ecotone_time": 1710374401,
+    "fjord_time": 1720627201,
+    "genesis": {
+     "l1": {
+      "hash": "0x438335a20d98863a4c0c97999eb2481921ccd28553eac6f913af7c12aec04108",
+      "number": 17422590
+     },
+     "l2": {
+      "hash": "0xdbf6a80fef073de06add9b0d14026d6e5a86c85f6d102c36d3d8e9cf89c2afd3",
+      "number": 105235063
+     },
+     "l2_time": 1686068903,
+     "system_config": {
+      "batcherAddr": "0x6887246668a3b87f54deb3b94ba47a6f63f32985",
+      "daFootprintGasScalar": 0,
+      "eip1559Params": "0x0000000000000000",
+      "gasLimit": 30000000,
+      "minBaseFee": 0,
+      "operatorFeeParams": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "overhead": "0x00000000000000000000000000000000000000000000000000000000000000bc",
+      "scalar": "0x00000000000000000000000000000000000000000000000000000000000a6fe0"
+     }
+    },
+    "granite_time": 1726070401,
+    "holocene_time": 1736445601,
+    "isthmus_time": 1746806401,
+    "jovian_time": 1764691201,
+    "karst_time": 1783526401,
+    "keep_karst_upgrade_gas": true,
+    "l1_chain_id": 1,
+    "l1_system_config_address": "0x229047fed2591dbec1ef1118d64f7af3db9eb290",
+    "l2_chain_id": 10,
+    "lagoon_time": 1799683201,
+    "max_sequencer_drift": 600,
+    "regolith_time": 0,
+    "seq_window_size": 3600
+   }
+  },
+  {
+   "chain": 8453,
+   "node": "https://8453.rpc.thirdweb.com",
+   "chainId": 8453,
+   "rollupConfig": {
+    "base": {
+     "azul": 1779991200,
+     "beryl": 1782410400,
+     "cobalt": 1790791200,
+     "denim": 1793901600
+    },
+    "batch_inbox_address": "0xff00000000000000000000000000000000008453",
+    "block_time": 2,
+    "canyon_time": 1704992401,
+    "chain_op_config": {
+     "eip1559Denominator": 50,
+     "eip1559DenominatorCanyon": 250,
+     "eip1559Elasticity": 6
+    },
+    "channel_timeout": 300,
+    "delta_time": 1708560000,
+    "deposit_contract_address": "0x49048044d57e1c92a77f79988d21fa8faf74e97e",
+    "ecotone_time": 1710374401,
+    "fjord_time": 1720627201,
+    "genesis": {
+     "l1": {
+      "hash": "0x5c13d307623a926cd31415036c8b7fa14572f9dac64528e857a470511fc30771",
+      "number": 17481768
+     },
+     "l2": {
+      "hash": "0xf712aa9241cc24369b143cf6dce85f0902a9731e70d66818a3a5845b296c73dd",
+      "number": 0
+     },
+     "l2_time": 1686789347,
+     "system_config": {
+      "baseFeeScalar": null,
+      "batcherAddr": "0x5050f69a9786f081509234f1a7f4684b5e5b76c9",
+      "blobBaseFeeScalar": null,
+      "daFootprintGasScalar": null,
+      "eip1559Denominator": null,
+      "eip1559Elasticity": null,
+      "gasLimit": 30000000,
+      "minBaseFee": null,
+      "operatorFeeConstant": null,
+      "operatorFeeScalar": null,
+      "overhead": "0x00000000000000000000000000000000000000000000000000000000000000bc",
+      "scalar": "0x00000000000000000000000000000000000000000000000000000000000a6fe0"
+     }
+    },
+    "granite_channel_timeout": 50,
+    "granite_time": 1726070401,
+    "holocene_time": 1736445601,
+    "isthmus_time": 1746806401,
+    "jovian_time": 1764691201,
+    "l1_chain_id": 1,
+    "l1_system_config_address": "0x73a79fab69143498ed3712e519a88a918e1f4072",
+    "l2_chain_id": 8453,
+    "max_sequencer_drift": 600,
+    "protocol_versions_address": "0x8062abc286f5e7d9428a0ccb9abd71e50d93b935",
+    "regolith_time": 1686789347,
+    "seq_window_size": 3600
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[package]
+name = "app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-os = { path = "../chelek-os" }
+chelek-ui = { path = "../chelek-ui" }
+chelek-net = { path = "../chelek-net" }
+chelek-chain = { path = "../chelek-chain" }
+chelek-send = { path = "../chelek-send" }
+chelek-glue = { path = "../chelek-glue" }
+chelek-seal = { path = "../chelek-seal" }
+chelek-store = { path = "../chelek-store" }
+chelek-vault = { path = "../chelek-vault" }
+chelek-literals = { path = "../chelek-literals" }
+chelek-charter = { path = "../chelek-charter" }
+chelek-proposal = { path = "../chelek-proposal" }
+chelek-rules = { path = "../chelek-rules" }
+chelek-file = { path = "../chelek-file" }
+chelek-standard = { path = "../chelek-standard" }
+chelek-scan = { path = "../chelek-scan" }
+chelek-company = { path = "../chelek-company" }
+chelek-venues = { path = "../chelek-venues" }
+chelek-fundset = { path = "../chelek-fundset" }
+chelek-motion = { path = "../chelek-motion" }
+chelek-funds = { path = "../chelek-funds" }
+chelek-rooms = { path = "../chelek-rooms" }
+chelek-home = { path = "../chelek-home" }
+chelek-trade = { path = "../chelek-trade" }
+chelek-stakes = { path = "../chelek-stakes" }
+chelek-copies = { path = "../chelek-copies" }
+chelek-rotate = { path = "../chelek-rotate" }
+chelek-watch = { path = "../chelek-watch" }
+chelek-cli = { path = "../chelek-cli" }
+chelek-wallet = { path = "../chelek-wallet" }
+chelek-record = { path = "../chelek-record" }
+chelek-addrbook = { path = "../chelek-addrbook" }
+chelek-qr = { path = "../chelek-qr" }
+chelek-casepost = { path = "../chelek-casepost" }
+
+[build-dependencies]
+chelek-pack = { path = "../chelek-pack" }

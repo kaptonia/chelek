@@ -1,0 +1,17 @@
+[package]
+name = "chelek-send"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-chain = { path = "../chelek-chain" }
+chelek-seal = { path = "../chelek-seal" }
+zikaron-anchor = { path = "../../vendor/zikaron-crates/crates/zikaron-anchor" }
+zikaron-send = { path = "../../vendor/zikaron-crates/crates/zikaron-send" }
+
+[dev-dependencies]
+chelek-net = { path = "../chelek-net" }

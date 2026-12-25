@@ -1,0 +1,20 @@
+[package]
+name = "chelek-charter"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "chelek.charter/1: one answer for one charter, its schedule's clock and the company's addresses; library plus the `chc` command"
+
+[dependencies]
+chelek = { path = "../chelek" }
+chelek-literals = { path = "../chelek-literals" }
+
+[[bin]]
+name = "chc"
+path = "src/bin/chc.rs"
+
+[[bin]]
+name = "ckc"
+path = "src/bin/ckc.rs"

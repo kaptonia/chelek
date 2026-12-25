@@ -1,0 +1,58 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/chelek",
+    "crates/chelek-os",
+    "crates/chelek-net",
+    "crates/chelek-qr",
+    "crates/chelek-addrbook",
+    "crates/chelek-face",
+    "crates/chelek-recordkit",
+    "crates/chelek-pack",
+    "crates/chelek-ui",
+    "crates/chelek-glue",
+    "crates/chelek-casepost",
+    "crates/chelek-literals",
+    "crates/chelek-casepost-stand",
+    "crates/chelek-seal",
+    "crates/chelek-charter",
+    "crates/chelek-proposal",
+    "crates/chelek-store",
+    "crates/chelek-chain",
+    "crates/chelek-rules",
+    "crates/chelek-file",
+    "crates/chelek-send",
+    "crates/chelek-record",
+    "crates/chelek-ethbridge",
+    "crates/chelek-standard",
+    "crates/chelek-vault",
+    "crates/chelek-scan",
+    "crates/chelek-company",
+    "crates/chelek-venues",
+    "crates/chelek-fundset",
+    "crates/chelek-motion",
+    "crates/chelek-funds",
+    "crates/chelek-rooms",
+    "crates/chelek-home",
+    "crates/chelek-trade",
+    "crates/chelek-stakes",
+    "crates/chelek-copies",
+    "crates/chelek-rotate",
+    "crates/chelek-watch",
+    "crates/chelek-cli",
+    "crates/chelek-wallet",
+    "crates/app",
+]
+exclude = ["vendor", "base", "tools"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97.1"
+license = "MIT"
+publish = false
+
+[profile.release]
+strip = "symbols"
+lto = "thin"
+overflow-checks = true

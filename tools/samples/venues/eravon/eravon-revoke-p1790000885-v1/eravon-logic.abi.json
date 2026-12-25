@@ -1,0 +1,1 @@
+[{"inputs":[{"name":"","type":"address"},{"name":"","type":"bytes32"}],"name":"revoke","outputs":[],"stateMutability":"nonpayable","type":"function"}]

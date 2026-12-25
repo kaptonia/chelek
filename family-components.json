@@ -1,0 +1,2232 @@
+{
+ "schema": 1,
+ "product": "CHELEK",
+ "release": "0.1.0",
+ "components": [
+  {
+   "id": "transport",
+   "familyVersion": 18,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 17
+   },
+   "vendored": {
+    "path": "vendor/zikaron-crates"
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "传输件"
+  },
+  {
+   "id": "node-answer",
+   "familyVersion": 22,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 21
+   },
+   "vendored": {
+    "path": "vendor/zikaron-crates"
+   },
+   "home": [
+    "crates/chelek-vault/src/chainx.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/chainx.rs",
+     "name": "a_node_is_said_by_its_kind_without_its_code"
+    }
+   ],
+   "nameZh": "读节点应答与拒因表"
+  },
+  {
+   "id": "log-scan",
+   "familyVersion": 25,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 24
+   },
+   "vendored": {
+    "path": "vendor/zikaron-crates"
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "扫日志"
+  },
+  {
+   "id": "tx-send",
+   "familyVersion": 32,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 31
+   },
+   "vendored": {
+    "path": "vendor/zikaron-crates"
+   },
+   "home": [
+    "crates/chelek-vault/src/chainx.rs",
+    "crates/chelek-vault/src/key.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/chainx.rs",
+     "name": "a_node_is_said_by_its_kind_without_its_code"
+    }
+   ],
+   "nameZh": "发送、nonce、收据、费率与 gas"
+  },
+  {
+   "id": "node-agreement",
+   "familyVersion": 27,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 26
+   },
+   "vendored": {
+    "path": "vendor/zikaron-crates"
+   },
+   "home": [
+    "crates/chelek-vault/src/chainx.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/chainx.rs",
+     "name": "a_node_is_said_by_its_kind_without_its_code"
+    }
+   ],
+   "nameZh": "多节点一致与链头"
+  },
+  {
+   "id": "os-platform",
+   "familyVersion": 13,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 12
+   },
+   "home": [
+    "crates/chelek-os/Cargo.toml",
+    "crates/chelek-os/src/lib.rs",
+    "crates/chelek-os/src/msi.rs",
+    "crates/chelek-os/src/musl.rs",
+    "crates/chelek-os/src/proxy.rs",
+    "crates/chelek-os/src/unix.rs",
+    "crates/chelek-os/src/windows.rs",
+    "crates/chelek-os/tests/entropy_said.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_child_never_runs_holding_a_listed_lock"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_folder_is_the_same_however_it_is_spelled"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_is_listed_while_it_is_open"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_let_go_while_a_child_starts_waits_for_the_start"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_name_is_given_by_the_first_way_the_volume_supports"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_wipe_leaves_zeros_where_the_secret_was"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_entry_is_going_when_it_is_not_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_owner_only_file_reads_back_as_one"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "entropy_is_read_and_differs"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "every_error_names_its_interface_and_path_and_keeps_its_kind"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "one_lock_more_than_the_list_holds_is_refused_by_name"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "replace_takes_the_place_whether_or_not_the_target_is_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_data_folder_named_by_the_variable_is_taken_only_whole"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_home_is_the_systems_own_variable_first"
+    },
+    {
+     "path": "crates/chelek-os/src/musl.rs",
+     "name": "the_system_call_numbers_are_the_kernels"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "a_proxy_place_is_read_or_left"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "gnome_settings_are_read_from_the_dconf_database_and_the_keyfile"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "kde_settings_are_read"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "the_desktop_files_are_read_by_desktop"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "the_environment_is_read"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "the_macos_configuration_is_read"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "the_system_is_read_without_writing"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "the_terminal_comes_before_the_system_for_the_command_line"
+    },
+    {
+     "path": "crates/chelek-os/src/proxy.rs",
+     "name": "the_windows_forms_are_read"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_command_line_on_the_path_where_it_ships_is_provided"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_file_made_runnable_runs_for_its_owner_alone"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_file_others_may_read_is_not_owner_only"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_folder_reached_by_a_link_is_the_same_folder"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_link_to_a_moved_app_is_off_and_made_again"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_place_not_writable_and_no_command_line_are_named"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_window_following_the_system_is_given_no_appearance_and_a_chosen_one_is_pinned"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "an_appimage_is_not_supported"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "each_notice_is_named_once_with_a_method_of_its_own"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "on_and_off_make_and_remove_the_one_link"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "the_administrator_dialog_is_read_by_what_it_said"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "the_toolbar_shows_on_the_desktop_alone"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "what_another_install_put_there_is_never_touched"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_command_line_in_a_folder_an_install_record_names_is_provided_and_never_switched"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_move_held_past_the_wait_is_refused_as_before"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_move_waits_out_a_file_held_for_a_moment"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_stand_in_home_keeps_the_app_folder_under_it"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "long_paths_take_the_extended_form"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_access_list_reads_back"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_profile_spelled_otherwise_is_still_the_profile"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_switchs_own_entry_is_never_read_as_provided"
+    },
+    {
+     "path": "crates/chelek-os/tests/entropy_said.rs",
+     "name": "an_entropy_error_names_its_interface_and_source"
+    }
+   ],
+   "nameZh": "平台件"
+  },
+  {
+   "id": "durable-write",
+   "familyVersion": 22,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 21
+   },
+   "home": [
+    "crates/chelek-glue/Cargo.toml",
+    "crates/chelek-glue/src/codes.rs",
+    "crates/chelek-glue/src/landing.rs",
+    "crates/chelek-glue/src/layout.rs",
+    "crates/chelek-glue/src/ledger.rs",
+    "crates/chelek-glue/src/lib.rs",
+    "crates/chelek-glue/src/trace.rs",
+    "crates/chelek-glue/tests/io_said.rs",
+    "crates/chelek-glue/tests/io_said_landing.rs",
+    "crates/chelek-glue/tests/landing_bare.rs",
+    "crates/chelek-glue/tests/landing_file_levels.rs",
+    "crates/chelek-glue/tests/landing_levels.rs",
+    "crates/chelek-glue/tests/storage.rs",
+    "crates/chelek-glue/tests/system_side.rs",
+    "crates/chelek-glue/tests/writer_lock.rs",
+    "crates/chelek-os/src/lib.rs",
+    "crates/chelek-os/tests/bare_names.rs",
+    "crates/chelek-seal/src/land.rs",
+    "crates/chelek-vault/src/home.rs",
+    "crates/chelek-vault/src/identity.rs",
+    "crates/chelek-vault/src/lang.rs",
+    "crates/chelek-vault/src/local.rs",
+    "crates/chelek-vault/src/machine.rs",
+    "crates/chelek-vault/src/places.rs",
+    "crates/chelek-vault/src/register.rs",
+    "crates/chelek-vault/src/settings.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-glue/tests/io_said.rs",
+     "name": "a_disk_failure_carries_the_systems_words"
+    },
+    {
+     "path": "crates/chelek-glue/tests/io_said_landing.rs",
+     "name": "a_landing_or_a_temporary_write_that_fails_says_the_operation_and_path"
+    },
+    {
+     "path": "crates/chelek-glue/tests/landing_bare.rs",
+     "name": "a_bare_name_lands_in_the_working_directory_and_syncs_it"
+    },
+    {
+     "path": "crates/chelek-glue/tests/landing_bare.rs",
+     "name": "the_child_lands_a_bare_name_where_it_was_started"
+    },
+    {
+     "path": "crates/chelek-glue/tests/landing_file_levels.rs",
+     "name": "a_file_lands_by_each_way_and_a_file_there_is_refused"
+    },
+    {
+     "path": "crates/chelek-glue/tests/landing_levels.rs",
+     "name": "an_empty_file_under_an_entrys_name_is_a_write_in_flight_and_is_taken_over"
+    },
+    {
+     "path": "crates/chelek-glue/tests/landing_levels.rs",
+     "name": "each_way_lands_and_never_replaces"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_copy_of_an_archive_reads_the_same_bytes"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_directory_that_cannot_be_listed_is_named_by_every_reader"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_name_that_is_not_utf8_is_named_not_dropped"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_named_file_is_read_as_it_lies_whatever_its_name"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_path_never_leaves_the_archive"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_symlink_wearing_an_entry_name_is_not_an_entry"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_write_cut_at_any_of_its_three_steps_leaves_a_legal_archive"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "a_write_over_the_cap_is_refused_before_anything_is_written"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "an_abandoned_write_leaves_the_archive_as_it_was"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "an_append_lands_the_bytes_and_leaves_no_residue"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "an_entry_is_owner_only_from_its_temporary_to_its_place"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "an_entry_name_is_sixty_four_lowercase_hex_and_nothing_else"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "an_oversize_file_is_refused_by_the_strict_read_and_disclosed_by_the_lenient_one"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "any_directory_is_a_legal_archive"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "concurrent_appends_of_the_same_name_settle_on_one_answer"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "different_bytes_under_a_taken_name_are_refused_and_change_nothing"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "every_name_falls_into_exactly_one_of_three_classes"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "only_a_regular_file_of_the_exact_tmp_shape_is_ours_to_sweep"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "the_binary_holds_no_verb_that_deletes"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "the_lenient_read_takes_any_directory_and_discloses_every_skip"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "the_same_bytes_twice_is_one_entry_and_no_second_write"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "the_strict_read_is_the_pile_and_refuses_rather_than_shorten"
+    },
+    {
+     "path": "crates/chelek-glue/tests/storage.rs",
+     "name": "the_sweep_takes_only_our_own_exact_shape"
+    },
+    {
+     "path": "crates/chelek-glue/tests/system_side.rs",
+     "name": "a_directory_under_a_system_name_is_not_the_systems"
+    },
+    {
+     "path": "crates/chelek-glue/tests/system_side.rs",
+     "name": "every_other_name_is_refused_as_before"
+    },
+    {
+     "path": "crates/chelek-glue/tests/system_side.rs",
+     "name": "the_systems_files_beside_this_crates_names_are_the_systems"
+    },
+    {
+     "path": "crates/chelek-glue/tests/writer_lock.rs",
+     "name": "a_parent_that_cannot_be_written_still_lets_the_folder_be_locked"
+    },
+    {
+     "path": "crates/chelek-glue/tests/writer_lock.rs",
+     "name": "a_writer_locks_the_folder_itself_and_lays_no_file_inside_or_beside_it"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_child_never_runs_holding_a_listed_lock"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_folder_is_the_same_however_it_is_spelled"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_is_listed_while_it_is_open"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_let_go_while_a_child_starts_waits_for_the_start"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_name_is_given_by_the_first_way_the_volume_supports"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_wipe_leaves_zeros_where_the_secret_was"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_entry_is_going_when_it_is_not_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_owner_only_file_reads_back_as_one"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "entropy_is_read_and_differs"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "every_error_names_its_interface_and_path_and_keeps_its_kind"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "one_lock_more_than_the_list_holds_is_refused_by_name"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "replace_takes_the_place_whether_or_not_the_target_is_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_data_folder_named_by_the_variable_is_taken_only_whole"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_home_is_the_systems_own_variable_first"
+    },
+    {
+     "path": "crates/chelek-os/tests/bare_names.rs",
+     "name": "a_paths_directory_is_its_parent_or_the_working_directory"
+    },
+    {
+     "path": "crates/chelek-os/tests/bare_names.rs",
+     "name": "each_form_lands_and_says_so"
+    },
+    {
+     "path": "crates/chelek-os/tests/bare_names.rs",
+     "name": "each_form_syncs_the_directory_it_landed_in"
+    },
+    {
+     "path": "crates/chelek-os/tests/bare_names.rs",
+     "name": "the_child_writes_its_form_where_it_was_started"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_canonical_path_is_shown_plainly"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_move_is_said_once_per_place_it_came_from"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_recorded_home_follows_the_machine_directory_it_lay_in"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "every_temporary_name_this_product_writes_is_read_as_one"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "a_custom_cell_this_build_cannot_read_is_written_back_whole"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "a_custom_networks_log_index_nodes_are_kept_beside_its_nodes_and_an_old_cell_reads_none"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "a_name_another_identity_holds_is_refused_and_its_own_name_is_kept"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "a_network_cell_this_build_lacks_is_carried"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "delete_is_allowed_only_with_a_backup_or_a_handover"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "registry_refuses_named_columns"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "registry_round_trips_without_key_material"
+    },
+    {
+     "path": "crates/chelek-vault/src/identity.rs",
+     "name": "the_network_cell_reads_into_one_choice"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "a_known_member_with_a_value_this_version_does_not_know_refuses_the_whole_file"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "a_proxy_cell_that_is_not_text_is_carried_until_chosen_again"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "alone_on_outranks_the_desktop_switch_on"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "alone_on_with_the_desktop_switch_off_is_alone_too"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "both_switches_off_leave_the_command_line_no_way_to_write"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "idle_is_due_at_the_mark_and_not_before"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "rest_keys_are_sealed_settings_carried_whole_and_never_said"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_command_line_anchoring_cell_reads_each_form"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_command_line_switches_round_trip_in_the_sealed_part_only"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_plain_file_reads_the_language_and_appearance_only"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "through_the_desktop_on_and_alone_off_is_the_door"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "unknown_members_and_the_proxy_cell_are_carried"
+    }
+   ],
+   "nameZh": "落盘与读不懂的档"
+  },
+  {
+   "id": "single-writer",
+   "familyVersion": 24,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 23
+   },
+   "home": [
+    "crates/chelek-os/src/lib.rs",
+    "crates/chelek-os/src/unix.rs",
+    "crates/chelek-os/src/windows.rs",
+    "crates/chelek-seal/src/writer.rs",
+    "crates/chelek-store/src/lock.rs",
+    "crates/chelek-vault/src/lang.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_child_never_runs_holding_a_listed_lock"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_folder_is_the_same_however_it_is_spelled"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_is_listed_while_it_is_open"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_let_go_while_a_child_starts_waits_for_the_start"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_name_is_given_by_the_first_way_the_volume_supports"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_wipe_leaves_zeros_where_the_secret_was"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_entry_is_going_when_it_is_not_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_owner_only_file_reads_back_as_one"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "entropy_is_read_and_differs"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "every_error_names_its_interface_and_path_and_keeps_its_kind"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "one_lock_more_than_the_list_holds_is_refused_by_name"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "replace_takes_the_place_whether_or_not_the_target_is_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_data_folder_named_by_the_variable_is_taken_only_whole"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_home_is_the_systems_own_variable_first"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_command_line_on_the_path_where_it_ships_is_provided"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_file_made_runnable_runs_for_its_owner_alone"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_file_others_may_read_is_not_owner_only"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_folder_reached_by_a_link_is_the_same_folder"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_link_to_a_moved_app_is_off_and_made_again"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_place_not_writable_and_no_command_line_are_named"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_window_following_the_system_is_given_no_appearance_and_a_chosen_one_is_pinned"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "an_appimage_is_not_supported"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "each_notice_is_named_once_with_a_method_of_its_own"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "on_and_off_make_and_remove_the_one_link"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "the_administrator_dialog_is_read_by_what_it_said"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "the_toolbar_shows_on_the_desktop_alone"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "what_another_install_put_there_is_never_touched"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_command_line_in_a_folder_an_install_record_names_is_provided_and_never_switched"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_move_held_past_the_wait_is_refused_as_before"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_move_waits_out_a_file_held_for_a_moment"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_stand_in_home_keeps_the_app_folder_under_it"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "long_paths_take_the_extended_form"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_access_list_reads_back"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_profile_spelled_otherwise_is_still_the_profile"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_switchs_own_entry_is_never_read_as_provided"
+    },
+    {
+     "path": "crates/chelek-seal/src/writer.rs",
+     "name": "another_machines_mark_or_one_that_does_not_read_is_no_license"
+    },
+    {
+     "path": "crates/chelek-seal/src/writer.rs",
+     "name": "one_holder_writes_and_a_second_is_told_it_is_busy"
+    }
+   ],
+   "nameZh": "单写者锁与跨机写者标"
+  },
+  {
+   "id": "local-seal",
+   "familyVersion": 14,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 13
+   },
+   "home": [
+    "crates/chelek-glue/src/sealed.rs",
+    "crates/chelek-seal/src/crypto.rs",
+    "crates/chelek-seal/src/envelope.rs",
+    "crates/chelek-seal/src/names.rs",
+    "crates/chelek-vault/src/cryptx.rs",
+    "crates/chelek-vault/src/local.rs",
+    "crates/chelek-vault/src/names.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "bip32_vector_one"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "hkdf_and_xchacha_vectors"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "phrase_round_trip"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "scrypt_rfc_vector"
+    }
+   ],
+   "nameZh": "本机封存档"
+  },
+  {
+   "id": "passcode-gate",
+   "familyVersion": 18,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 17
+   },
+   "home": [
+    "crates/chelek-seal/src/keybox.rs",
+    "crates/chelek-vault/src/keybox.rs"
+   ],
+   "tests": [],
+   "nameZh": "口令门协议"
+  },
+  {
+   "id": "key-file",
+   "familyVersion": 11,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 10
+   },
+   "home": [
+    "crates/chelek-seal/src/crypto.rs",
+    "crates/chelek-seal/src/kdf.rs",
+    "crates/chelek-vault/src/cryptx.rs",
+    "crates/chelek-vault/src/family.rs",
+    "crates/chelek-vault/src/keystore.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "bip32_vector_one"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "hkdf_and_xchacha_vectors"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "phrase_round_trip"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "scrypt_rfc_vector"
+    },
+    {
+     "path": "crates/chelek-vault/src/keystore.rs",
+     "name": "eight_digits_in_a_run_are_weak_and_a_long_mixed_phrase_is_strong"
+    },
+    {
+     "path": "crates/chelek-vault/src/keystore.rs",
+     "name": "ks_fixed_dump"
+    }
+   ],
+   "nameZh": "密钥文件"
+  },
+  {
+   "id": "machine-backup",
+   "familyVersion": 19,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 18
+   },
+   "home": [
+    "crates/chelek-vault/src/backup.rs",
+    "crates/chelek-vault/src/machine.rs",
+    "crates/chelek-vault/src/rekey.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/backup.rs",
+     "name": "a_backup_password_is_judged_in_one_place"
+    },
+    {
+     "path": "crates/chelek-vault/src/backup.rs",
+     "name": "a_member_is_plain_segments_on_every_system"
+    },
+    {
+     "path": "crates/chelek-vault/src/backup.rs",
+     "name": "a_package_carrying_an_index_is_refused"
+    },
+    {
+     "path": "crates/chelek-vault/src/cryptx.rs",
+     "name": "hkdf_and_xchacha_vectors"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "a_known_member_with_a_value_this_version_does_not_know_refuses_the_whole_file"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "a_proxy_cell_that_is_not_text_is_carried_until_chosen_again"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "alone_on_outranks_the_desktop_switch_on"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "alone_on_with_the_desktop_switch_off_is_alone_too"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "both_switches_off_leave_the_command_line_no_way_to_write"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "idle_is_due_at_the_mark_and_not_before"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "rest_keys_are_sealed_settings_carried_whole_and_never_said"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_command_line_anchoring_cell_reads_each_form"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_command_line_switches_round_trip_in_the_sealed_part_only"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_plain_file_reads_the_language_and_appearance_only"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "through_the_desktop_on_and_alone_off_is_the_door"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "unknown_members_and_the_proxy_cell_are_carried"
+    }
+   ],
+   "nameZh": "整机备份"
+  },
+  {
+   "id": "ui-kit",
+   "familyVersion": 32,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 30
+   },
+   "home": [
+    "crates/chelek-vault/src/when.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-os/src/secret.rs",
+     "name": "a_full_block_takes_no_more"
+    },
+    {
+     "path": "crates/chelek-os/src/secret.rs",
+     "name": "edits_stay_in_one_block_and_debug_hides_the_text"
+    },
+    {
+     "path": "crates/chelek-vault/src/when.rs",
+     "name": "a_date_range_holds_both_ends_and_drops_the_unanchored"
+    },
+    {
+     "path": "crates/chelek-vault/src/when.rs",
+     "name": "days_from_civil_inverts_civil"
+    },
+    {
+     "path": "crates/chelek-vault/src/when.rs",
+     "name": "posix_rules_give_daylight_offsets_on_both_hemispheres"
+    },
+    {
+     "path": "crates/chelek-vault/src/when.rs",
+     "name": "the_default_zone_is_the_systems_and_a_chosen_utc_stays"
+    },
+    {
+     "path": "crates/chelek-vault/src/when.rs",
+     "name": "the_switch_happens_at_the_named_local_second"
+    },
+    {
+     "path": "crates/chelek-vault/src/when.rs",
+     "name": "utc_moment_has_no_t_and_keeps_seconds"
+    }
+   ],
+   "nameZh": "界面件库与窗壳"
+  },
+  {
+   "id": "bilingual-table",
+   "familyVersion": 24,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 23
+   },
+   "home": [
+    "crates/chelek-vault/src/lang.rs"
+   ],
+   "tests": [],
+   "nameZh": "两语文案表与检查"
+  },
+  {
+   "id": "app-skeleton",
+   "familyVersion": 26,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 25
+   },
+   "home": [
+    "crates/chelek-glue/src/trace.rs",
+    "crates/chelek-vault/src/fault.rs",
+    "crates/chelek-vault/src/feature.rs",
+    "crates/chelek-vault/src/home.rs",
+    "crates/chelek-vault/src/local.rs",
+    "crates/chelek-vault/src/trace.rs",
+    "crates/chelek/src/trace.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/fault.rs",
+     "name": "a_node_reached_that_refused_is_never_said_unreachable"
+    },
+    {
+     "path": "crates/chelek-vault/src/fault.rs",
+     "name": "every_refusal_whose_next_step_points_to_the_nodes_words_shows_them"
+    },
+    {
+     "path": "crates/chelek-vault/src/fault.rs",
+     "name": "the_details_shown_carry_values_never_codes"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_canonical_path_is_shown_plainly"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_move_is_said_once_per_place_it_came_from"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_recorded_home_follows_the_machine_directory_it_lay_in"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "every_temporary_name_this_product_writes_is_read_as_one"
+    }
+   ],
+   "nameZh": "应用骨架"
+  },
+  {
+   "id": "cli-skeleton",
+   "familyVersion": 26,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 25
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "命令行骨架与契约自答"
+  },
+  {
+   "id": "packaging-release",
+   "familyVersion": 10,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 8
+   },
+   "home": [
+    "crates/chelek-os/src/version.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-os/src/version.rs",
+     "name": "a_release_says_three_numbers_and_a_small_version_four"
+    },
+    {
+     "path": "crates/chelek-os/src/version.rs",
+     "name": "the_small_number_is_read_with_or_without_its_line_end"
+    }
+   ],
+   "nameZh": "打包与发布"
+  },
+  {
+   "id": "ci-toolchain",
+   "familyVersion": 9,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 8
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "CI 与工具链"
+  },
+  {
+   "id": "family-literals",
+   "familyVersion": 11,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 10
+   },
+   "home": [
+    "crates/chelek-vault/src/keybox.rs"
+   ],
+   "tests": [],
+   "nameZh": "家族字面登记"
+  },
+  {
+   "id": "structure-pins",
+   "familyVersion": 21,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 20
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "结构测试钉与秘密落盘检查"
+  },
+  {
+   "id": "cli-desktop",
+   "familyVersion": 31,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 30
+   },
+   "home": [
+    "crates/chelek-os/src/cli_path.rs",
+    "crates/chelek-os/src/door.rs",
+    "crates/chelek-os/src/lib.rs",
+    "crates/chelek-os/src/machine.rs",
+    "crates/chelek-os/src/unix.rs",
+    "crates/chelek-os/src/windows.rs",
+    "crates/chelek-seal/src/machine.rs",
+    "crates/chelek-vault/src/fault.rs",
+    "crates/chelek-vault/src/home.rs",
+    "crates/chelek-vault/src/lang.rs",
+    "crates/chelek-vault/src/machine.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-os/src/cli_path.rs",
+     "name": "a_program_is_installed_where_an_install_record_names_its_folder"
+    },
+    {
+     "path": "crates/chelek-os/src/cli_path.rs",
+     "name": "the_installer_provides_the_command_line_only_where_it_wrote_its_folder_into_its_own_path"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_client_gone_before_it_is_judged"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_client_in_the_doorway_when_it_closes_is_not_served"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_closed_door_opens_again_at_the_same_place"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_conversation_under_way_finishes_after_the_door_closes"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_door_carries_bytes_both_ways_and_closes"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_door_left_behind_is_replaced_and_an_open_one_is_not"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_place_too_long_is_refused_by_name"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_read_waits_no_longer_than_its_deadline"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_waiting_door_wakes_on_its_close_with_its_place_gone"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "a_write_waits_no_longer_than_its_deadline"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "another_user_is_refused_both_ways"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "closing_twice_does_nothing_more"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "once_closed_nobody_reaches_the_door"
+    },
+    {
+     "path": "crates/chelek-os/src/door.rs",
+     "name": "the_door_is_its_owners_only"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_child_never_runs_holding_a_listed_lock"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_folder_is_the_same_however_it_is_spelled"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_is_listed_while_it_is_open"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_lock_let_go_while_a_child_starts_waits_for_the_start"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_name_is_given_by_the_first_way_the_volume_supports"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "a_wipe_leaves_zeros_where_the_secret_was"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_entry_is_going_when_it_is_not_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "an_owner_only_file_reads_back_as_one"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "entropy_is_read_and_differs"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "every_error_names_its_interface_and_path_and_keeps_its_kind"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "one_lock_more_than_the_list_holds_is_refused_by_name"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "replace_takes_the_place_whether_or_not_the_target_is_there"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_data_folder_named_by_the_variable_is_taken_only_whole"
+    },
+    {
+     "path": "crates/chelek-os/src/lib.rs",
+     "name": "the_home_is_the_systems_own_variable_first"
+    },
+    {
+     "path": "crates/chelek-os/src/machine.rs",
+     "name": "a_machine_directory_inside_the_folder_is_kept_relative_and_follows_a_copied_home"
+    },
+    {
+     "path": "crates/chelek-os/src/machine.rs",
+     "name": "a_pointer_is_settled_to_its_one_form_and_never_laid"
+    },
+    {
+     "path": "crates/chelek-os/src/machine.rs",
+     "name": "the_machine_directory_is_read_level_by_level"
+    },
+    {
+     "path": "crates/chelek-os/src/machine.rs",
+     "name": "with_no_pointer_the_machine_directory_is_the_one_the_product_answers"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_command_line_on_the_path_where_it_ships_is_provided"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_file_made_runnable_runs_for_its_owner_alone"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_file_others_may_read_is_not_owner_only"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_folder_reached_by_a_link_is_the_same_folder"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_link_to_a_moved_app_is_off_and_made_again"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_place_not_writable_and_no_command_line_are_named"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "a_window_following_the_system_is_given_no_appearance_and_a_chosen_one_is_pinned"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "an_appimage_is_not_supported"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "each_notice_is_named_once_with_a_method_of_its_own"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "on_and_off_make_and_remove_the_one_link"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "the_administrator_dialog_is_read_by_what_it_said"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "the_toolbar_shows_on_the_desktop_alone"
+    },
+    {
+     "path": "crates/chelek-os/src/unix.rs",
+     "name": "what_another_install_put_there_is_never_touched"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_command_line_in_a_folder_an_install_record_names_is_provided_and_never_switched"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_move_held_past_the_wait_is_refused_as_before"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_move_waits_out_a_file_held_for_a_moment"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "a_stand_in_home_keeps_the_app_folder_under_it"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "long_paths_take_the_extended_form"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_access_list_reads_back"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_profile_spelled_otherwise_is_still_the_profile"
+    },
+    {
+     "path": "crates/chelek-os/src/windows.rs",
+     "name": "the_switchs_own_entry_is_never_read_as_provided"
+    },
+    {
+     "path": "crates/chelek-seal/src/machine.rs",
+     "name": "the_switch_sends_what_there_is_or_leaves_it"
+    },
+    {
+     "path": "crates/chelek-seal/src/machine.rs",
+     "name": "the_three_read_as_the_desktop_writes_them"
+    },
+    {
+     "path": "crates/chelek-vault/src/fault.rs",
+     "name": "a_node_reached_that_refused_is_never_said_unreachable"
+    },
+    {
+     "path": "crates/chelek-vault/src/fault.rs",
+     "name": "every_refusal_whose_next_step_points_to_the_nodes_words_shows_them"
+    },
+    {
+     "path": "crates/chelek-vault/src/fault.rs",
+     "name": "the_details_shown_carry_values_never_codes"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_canonical_path_is_shown_plainly"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_move_is_said_once_per_place_it_came_from"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "a_recorded_home_follows_the_machine_directory_it_lay_in"
+    },
+    {
+     "path": "crates/chelek-vault/src/home.rs",
+     "name": "every_temporary_name_this_product_writes_is_read_as_one"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "a_known_member_with_a_value_this_version_does_not_know_refuses_the_whole_file"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "a_proxy_cell_that_is_not_text_is_carried_until_chosen_again"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "alone_on_outranks_the_desktop_switch_on"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "alone_on_with_the_desktop_switch_off_is_alone_too"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "both_switches_off_leave_the_command_line_no_way_to_write"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "idle_is_due_at_the_mark_and_not_before"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "rest_keys_are_sealed_settings_carried_whole_and_never_said"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_command_line_anchoring_cell_reads_each_form"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_command_line_switches_round_trip_in_the_sealed_part_only"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "the_plain_file_reads_the_language_and_appearance_only"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "through_the_desktop_on_and_alone_off_is_the_door"
+    },
+    {
+     "path": "crates/chelek-vault/src/machine.rs",
+     "name": "unknown_members_and_the_proxy_cell_are_carried"
+    }
+   ],
+   "nameZh": "命令行经桌面同源"
+  },
+  {
+   "id": "qr-code",
+   "familyVersion": 4,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 3
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "二维码出码与回读自测"
+  },
+  {
+   "id": "sealed-layer",
+   "familyVersion": 15,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 14
+   },
+   "home": [
+    "crates/chelek-seal/Cargo.toml",
+    "crates/chelek-seal/src/credential.rs",
+    "crates/chelek-seal/src/ground.rs",
+    "crates/chelek-seal/src/identities.rs",
+    "crates/chelek-seal/src/lib.rs",
+    "crates/chelek-seal/src/machine.rs",
+    "crates/chelek-seal/src/places.rs",
+    "crates/chelek-seal/src/trouble.rs",
+    "crates/chelek-seal/src/writer.rs",
+    "crates/chelek-seal/tests/closure.rs",
+    "crates/chelek-vault/src/keybox.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "a_key_never_added_deleted_or_not_in_its_form_opens_nothing_by_one_name"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "a_note_is_one_short_line_and_the_keys_are_bounded"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "a_reader_meanwhile_reads_a_whole_record"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "a_record_is_three_members_owner_only_and_holds_no_key"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "a_record_not_in_its_shape_is_refused_and_removed"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "a_record_that_never_expires_opens_at_any_time"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "deleting_one_key_leaves_the_other"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "one_key_opens_wherever_it_is_brought"
+    },
+    {
+     "path": "crates/chelek-seal/src/credential.rs",
+     "name": "the_record_is_judged_in_one_order"
+    },
+    {
+     "path": "crates/chelek-seal/src/ground.rs",
+     "name": "a_file_without_log_index_nodes_reads_them_as_none_and_writes_back_the_same_bytes"
+    },
+    {
+     "path": "crates/chelek-seal/src/ground.rs",
+     "name": "an_old_file_reads_as_one_record_a_chain"
+    },
+    {
+     "path": "crates/chelek-seal/src/ground.rs",
+     "name": "the_log_index_nodes_of_a_chain_read_back_apart_from_its_public_nodes"
+    },
+    {
+     "path": "crates/chelek-seal/src/ground.rs",
+     "name": "the_new_form_reads_back_what_it_wrote_and_keeps_one_record_a_chain"
+    },
+    {
+     "path": "crates/chelek-seal/src/identities.rs",
+     "name": "a_row_made_for_a_reroot_names_its_old_root"
+    },
+    {
+     "path": "crates/chelek-seal/src/identities.rs",
+     "name": "a_seat_names_its_next_and_former_keys"
+    },
+    {
+     "path": "crates/chelek-seal/src/identities.rs",
+     "name": "a_seat_names_its_root_its_key_in_office_and_the_generation_of_the_words_it_comes_from"
+    },
+    {
+     "path": "crates/chelek-seal/src/identities.rs",
+     "name": "new_words_whose_first_key_took_over_an_older_root_are_written_as_they_are"
+    },
+    {
+     "path": "crates/chelek-seal/src/machine.rs",
+     "name": "the_switch_sends_what_there_is_or_leaves_it"
+    },
+    {
+     "path": "crates/chelek-seal/src/machine.rs",
+     "name": "the_three_read_as_the_desktop_writes_them"
+    },
+    {
+     "path": "crates/chelek-seal/src/trouble.rs",
+     "name": "a_missing_path_below_a_file_is_not_a_folder"
+    },
+    {
+     "path": "crates/chelek-seal/src/writer.rs",
+     "name": "another_machines_mark_or_one_that_does_not_read_is_no_license"
+    },
+    {
+     "path": "crates/chelek-seal/src/writer.rs",
+     "name": "one_holder_writes_and_a_second_is_told_it_is_busy"
+    },
+    {
+     "path": "crates/chelek-seal/tests/closure.rs",
+     "name": "the_sealed_layers_closure_holds_no_window"
+    },
+    {
+     "path": "crates/chelek-seal/tests/closure.rs",
+     "name": "the_sealed_layers_third_party_crates_are_the_closed_seven"
+    }
+   ],
+   "nameZh": "封存层(桌面与命令行同一实现)"
+  },
+  {
+   "id": "md-editor",
+   "familyVersion": 6,
+   "origin": {
+    "by": "GALEED",
+    "from": "ERAVON",
+    "previous": 5
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "Markdown 正文编辑器与排版读块"
+  },
+  {
+   "id": "one-file",
+   "familyVersion": 7,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 6
+   },
+   "home": [
+    "crates/chelek-glue/src/container.rs",
+    "crates/chelek-glue/src/names.rs",
+    "crates/chelek-glue/src/onefile.rs",
+    "crates/chelek-glue/src/read.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-glue/src/onefile.rs",
+     "name": "a_set_lays_out_the_same_whatever_order_it_comes_in_and_reads_back_whole"
+    },
+    {
+     "path": "crates/chelek-glue/src/onefile.rs",
+     "name": "a_stream_is_read_item_by_item_without_a_bound_and_an_unread_rest_is_skipped"
+    },
+    {
+     "path": "crates/chelek-glue/src/onefile.rs",
+     "name": "each_bad_form_is_named"
+    },
+    {
+     "path": "crates/chelek-glue/src/onefile.rs",
+     "name": "the_writer_refuses_a_name_out_of_shape_or_order_before_writing_it"
+    }
+   ],
+   "nameZh": "单文件容器"
+  },
+  {
+   "id": "face-core",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [
+    "crates/chelek-face/Cargo.toml",
+    "crates/chelek-face/src/bin/ckf.rs",
+    "crates/chelek-face/src/carried.rs",
+    "crates/chelek-face/src/consent.rs",
+    "crates/chelek-face/src/input.rs",
+    "crates/chelek-face/src/lib.rs",
+    "crates/chelek-face/src/names.rs",
+    "crates/chelek-face/src/reading.rs",
+    "crates/chelek-face/src/shapes.rs",
+    "crates/chelek-face/tests/ckf_edges.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-face/tests/ckf_edges.rs",
+     "name": "a_character_device_is_read_to_its_end"
+    },
+    {
+     "path": "crates/chelek-face/tests/ckf_edges.rs",
+     "name": "a_named_pipe_is_misuse_and_never_blocks"
+    },
+    {
+     "path": "crates/chelek-face/tests/ckf_edges.rs",
+     "name": "an_argument_that_is_not_utf8_is_a_bad_argument"
+    },
+    {
+     "path": "crates/chelek-face/tests/ckf_edges.rs",
+     "name": "the_first_barred_value_is_named"
+    },
+    {
+     "path": "crates/chelek-face/tests/ckf_edges.rs",
+     "name": "the_signer_s_consent_holds_under_its_root_alone"
+    },
+    {
+     "path": "crates/chelek-face/tests/ckf_edges.rs",
+     "name": "the_sixteen_mebibyte_bound"
+    }
+   ],
+   "nameZh": "面法核"
+  },
+  {
+   "id": "face-glue",
+   "familyVersion": 7,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 6
+   },
+   "home": [
+    "crates/chelek-glue/src/face.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-glue/src/face.rs",
+     "name": "a_consent_text_reads_back_and_holds_under_its_root_alone"
+    }
+   ],
+   "nameZh": "面法粘合件"
+  },
+  {
+   "id": "background-audit",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "后台审计"
+  },
+  {
+   "id": "page-reads",
+   "familyVersion": 1,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": null
+   },
+   "home": [
+    "crates/chelek-vault/src/reads.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/reads.rs",
+     "name": "a_cell_derives_once_per_key"
+    },
+    {
+     "path": "crates/chelek-vault/src/reads.rs",
+     "name": "a_reading_lands_only_of_the_generation_last_asked_and_the_old_stays_shown"
+    },
+    {
+     "path": "crates/chelek-vault/src/reads.rs",
+     "name": "a_watched_file_changed_from_outside_is_seen_and_no_other"
+    }
+   ],
+   "nameZh": "窗的读页与画帧"
+  },
+  {
+   "id": "key-office",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "换钥立件"
+  },
+  {
+   "id": "identity-page",
+   "familyVersion": 5,
+   "origin": {
+    "by": "ERAVON",
+    "from": "ERAVON",
+    "previous": 4
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "身份页"
+  },
+  {
+   "id": "first-run",
+   "familyVersion": 4,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 3
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "首启向导"
+  },
+  {
+   "id": "deploy-table",
+   "familyVersion": 4,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 3
+   },
+   "home": [
+    "crates/chelek-vault/src/deploy.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "a_kept_chain_takes_its_rows_log_index_node_once_and_one_removed_is_not_put_back"
+    },
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "a_network_equal_to_a_row_is_that_row"
+    },
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "a_row_of_three_nodes_is_read_by_all_three"
+    },
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "a_rows_chain_and_registry_name_it_whatever_its_nodes"
+    },
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "each_kind_is_read_by_its_kind_and_every_name_stays_known"
+    },
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "every_row_is_well_formed_and_names_are_distinct"
+    },
+    {
+     "path": "crates/chelek-vault/src/deploy.rs",
+     "name": "six_rows_carry_one_log_index_node_and_the_row_is_judged_by_its_public_nodes_alone"
+    }
+   ],
+   "nameZh": "部署表"
+  },
+  {
+   "id": "chain-pages",
+   "familyVersion": 7,
+   "origin": {
+    "by": "ERAVON",
+    "from": "ERAVON",
+    "previous": 5
+   },
+   "home": [
+    "crates/chelek-literals/src/factory.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-literals/src/factory.rs",
+     "name": "each_factory_row_names_its_chain_once_with_three_nodes_of_three_hosts"
+    }
+   ],
+   "nameZh": "网络页、添加网络与向导选网络"
+  },
+  {
+   "id": "read-together",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "vendored": {
+    "path": "vendor/zikaron-crates"
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "各链同读"
+  },
+  {
+   "id": "amount-units",
+   "familyVersion": 1,
+   "origin": {
+    "by": "GALEED",
+    "from": "ERAVON",
+    "previous": null
+   },
+   "home": [
+    "crates/chelek-literals/src/units.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "a_comma_reads_only_as_a_thousands_separator"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "a_short_writing_comes_only_with_its_whole_one"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "an_action_takes_the_decimals_in_one_order"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "an_amount_is_written_one_way_with_what_the_caller_gives"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "signs_a_lone_point_and_blanks_are_no_amount"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "the_example_table_reads_and_writes_back_row_by_row"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "the_plain_writing_reads_back_to_the_same_integer"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "the_short_table_cuts_toward_zero"
+    },
+    {
+     "path": "crates/chelek-literals/src/units.rs",
+     "name": "the_whole_uint256_range_and_one_past_it"
+    }
+   ],
+   "nameZh": "金额单位:最小单位与整币的换算与写法"
+  },
+  {
+   "id": "address-book",
+   "familyVersion": 1,
+   "origin": {
+    "by": "ERAVON",
+    "from": "ERAVON",
+    "previous": null
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "地址簿"
+  },
+  {
+   "id": "record-anchor",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [
+    "crates/chelek-recordkit/src/b64.rs",
+    "crates/chelek-recordkit/src/badge.rs",
+    "crates/chelek-recordkit/src/check.rs",
+    "crates/chelek-recordkit/src/doc.rs",
+    "crates/chelek-recordkit/src/kitdir.rs",
+    "crates/chelek-recordkit/src/lib.rs",
+    "crates/chelek-recordkit/src/reading.rs",
+    "crates/chelek-recordkit/src/tokens.rs",
+    "crates/chelek-recordkit/src/v2/dispatch.rs",
+    "crates/chelek-recordkit/src/v2/doc.rs",
+    "crates/chelek-recordkit/src/v2/kit.rs",
+    "crates/chelek-recordkit/src/v2/mod.rs",
+    "crates/chelek-recordkit/src/v2/read.rs",
+    "crates/chelek-recordkit/src/v2/tokens.rs",
+    "crates/chelek-recordkit/tests/kit_corners.rs",
+    "crates/chelek-recordkit/tests/v2_kit.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-recordkit/src/kitdir.rs",
+     "name": "each_part_of_the_kit_path_rule_is_named_with_where"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_badge_of_one_grant_round_trips"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_badge_segment_that_is_no_entry_carries_the_parent_token"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_badge_that_starts_with_an_upstream_is_incomplete"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_badge_without_the_prefix_is_refused"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_broken_byte_link_names_its_segment"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_chain_whose_first_hop_states_an_upstream_is_incomplete"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_grant_that_is_no_entry_fails_check_one_and_leaves_the_rest_unknown"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_grant_with_no_audit_input_is_partial_at_best"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_green_grant_needs_an_anchor_a_covering_basis_and_a_complete_record"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_kit_carrying_an_entry_reports_its_bytes_and_its_invalids"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_kit_without_a_manifest_and_a_kit_with_an_extra_file"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_manifest_signed_by_another_key_is_refused"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_manifest_signed_under_the_ack_domain_is_refused"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_revocation_in_the_issuers_ledger_fails_check_six"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_self_signed_manifest_is_a_manifest"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "a_two_hop_chain_links_by_bytes_and_by_ledger"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "an_empty_badge_is_refused_on_both_sides"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "an_empty_chain_is_fail_with_chain_empty"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "an_empty_kit_is_ok_and_says_so_through_its_counts"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "an_entry_of_another_type_fails_check_one_as_not_a_grant"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "attribution_is_a_statement_about_bytes"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "base64url_is_canonical_and_unpadded"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "depth_reads_history_entries_of_one_digest"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "kit_paths_follow_7_2"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "manifest_decision_order"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "manifest_row_rules_carry_the_index"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "manifest_rows_must_be_distinct_and_sorted"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "pairing_walks_its_six_verdicts"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/kit_corners.rs",
+     "name": "reachability_starts_at_an_entry_the_ledger_need_not_hold"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "a_contents_row_outside_its_form_fails_contents"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "a_directory_originals_row_carries_any_string_as_its_name"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "a_grant_package_needs_a_root"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "a_grant_package_result_row_has_two_members"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "a_kit1_kit_is_read_by_kit1_and_refused_by_kit2"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "a_one_file_kit_is_read_under_the_law_its_manifest_names"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "an_old_badge_still_decodes"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "an_old_grant_checks_green_after_its_issuer_upgrades"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "an_old_grant_without_a_continuation_is_partial"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "old_documents_go_to_kit1"
+    },
+    {
+     "path": "crates/chelek-recordkit/tests/v2_kit.rs",
+     "name": "one_file_order_and_subjects"
+    }
+   ],
+   "nameZh": "核验记录包"
+  },
+  {
+   "id": "update-check",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ZIKARON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "检查更新"
+  },
+  {
+   "id": "eth-bridge",
+   "familyVersion": 4,
+   "origin": {
+    "by": "ERAVON",
+    "from": "ERAVON",
+    "previous": 3
+   },
+   "home": [
+    "crates/chelek-literals/src/ethbridge.rs"
+   ],
+   "tests": [
+    {
+     "path": "crates/chelek-literals/src/ethbridge.rs",
+     "name": "a_deposit_record_starts_signing_and_moves_to_sent_only_once_its_hash_is_known"
+    },
+    {
+     "path": "crates/chelek-literals/src/ethbridge.rs",
+     "name": "a_kept_member_is_replaced_in_place_and_the_list_stays_sorted"
+    },
+    {
+     "path": "crates/chelek-literals/src/ethbridge.rs",
+     "name": "every_eth_lane_starts_and_ends_on_two_chains_and_is_found_by_its_two_ends_only"
+    }
+   ],
+   "nameZh": "ETH 跨链"
+  },
+  {
+   "id": "case-post",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ERAVON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "案内通信"
+  },
+  {
+   "id": "case-chat",
+   "familyVersion": 2,
+   "origin": {
+    "by": "ERAVON",
+    "from": "ERAVON",
+    "previous": 1
+   },
+   "home": [],
+   "tests": [],
+   "nameZh": "案内消息的对话卡"
+  }
+ ]
+}
